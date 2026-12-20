@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.24",
+  "version": "2.0.26",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.24 紧急修复: 新手村可击杀鸡/鹿并正常升级、银杏/边界/比奇城门必刷34只新手怪、修复怪物ID浮点匹配、显式提示打怪报错与击杀经验",
-  "generated_at": 1797781176,
-  "expires_at": 1800373176,
+  "notes": "v2.0.26 紧急修复: 打怪时拉动摇杆立即打断攻击/施法并移动、防怪物本地游荡拉回、新手村必刷34只怪与允许打怪升级",
+  "generated_at": 1797781487,
+  "expires_at": 1800373487,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.24",
-      "file": "patch_2.0.24.pck",
+      "id": "patch_2.0.26",
+      "file": "patch_2.0.26.pck",
       "platform": "all",
-      "url": "https://raw.githubusercontent.com/Visin1991/Mir2Rebuild-Releases/main/v2.0.24/patch_2.0.24.pck",
-      "sha256": "4584d3431d096b4b62b6e32dc8fbfd8a0590464d5a5c29f8cb125f9df2eb85ed",
-      "size": 1268140,
+      "url": "https://raw.githubusercontent.com/Visin1991/Mir2Rebuild-Releases/main/v2.0.26/patch_2.0.26.pck",
+      "sha256": "61ed629a974425a8be76ea5033c4b7425ae1b0ad81926c50ef29aad6ad608e25",
+      "size": 1269452,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -46,5 +46,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "O1SgjU08kFkupZRBF/AgwJyuD8vcnATa039WTvufZJglOG7mZjQzIVSFTSPa0+i5AM5EikyRVZznjcn/d6WLgFC6Vi4OveiMxPR0iJm2i19cqTPbDdI7rR9Yj5mcFBZNxArYU4yGq93B+ZYOWVc0rg3A3bxGtNpsBFpHFAMyZNXboVwW1lf34QIn/qp+bEfSQM2LIqFkdofLyvPLwBOkN5QpHckO/ZfDCyDsWixT48O9eeTvP+eGONbW2WgzYMw5DAwVlmlcpJR+/CIu3nOoACkDOb+KIlRCqHEOfaT/zQtBJSGE2kFReoHwJ8SKmsBW9qFXWGdEc5+TlfVGPGYZdQ=="
+  "signature": "cTdmu3lsRVIVJPJBx8bEuQcT/XBwbE8IuFlRl3I8VmGj/wDGLd8UEUAVdo0pEvX0DjPYmsN7B/vn/1gKqrTgaG3Ig0aR5RwWY1VpsXfT1AnCVlxeSKOz/hGkUc8mgXzpRXOg0TUIOu/rilkijiw2D+0D5xlj1+lDCbYs/qFY4h+ExTPOLMJkPJyR74VKfvkzrNs468BEglgrvqZauCpLJKE1hU/2BW9C613toxrN2X+YfGSMBWmPwNWZtMIM0Au6bnOeqvqmozfvxWKnk9NgC/u9Gn1qU3UP3c+7oEaVxwbh5bXV6/P2EmWSavkBxy1+i4HWXt6mDQu236FGJc0yIg=="
 }
