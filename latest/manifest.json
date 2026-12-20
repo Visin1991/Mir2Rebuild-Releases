@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.26",
+  "version": "2.0.27",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.26 紧急修复: 打怪时拉动摇杆立即打断攻击/施法并移动、防怪物本地游荡拉回、新手村必刷34只怪与允许打怪升级",
-  "generated_at": 1797781487,
-  "expires_at": 1800373487,
+  "notes": "v2.0.27: 切国内高速 jsDelivr 热更源 + 服务端主动推送热更通知 + 全城/元宝NPC恢复 + 新手村打鸡升级 + 防怪物拉回 + 摇杆立即打断移动 + AI呆瓜全修",
+  "generated_at": 1797782503,
+  "expires_at": 1800374503,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.26",
-      "file": "patch_2.0.26.pck",
+      "id": "patch_2.0.27",
+      "file": "patch_2.0.27.pck",
       "platform": "all",
-      "url": "https://raw.githubusercontent.com/Visin1991/Mir2Rebuild-Releases/main/v2.0.26/patch_2.0.26.pck",
-      "sha256": "61ed629a974425a8be76ea5033c4b7425ae1b0ad81926c50ef29aad6ad608e25",
-      "size": 1269452,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.27/v2.0.27/patch_2.0.27.pck",
+      "sha256": "f5a03dd12ccbf7a386ba2e8a9c76055ceace8772268e61a2d3a17e2a5805112b",
+      "size": 1269612,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -46,5 +46,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "cTdmu3lsRVIVJPJBx8bEuQcT/XBwbE8IuFlRl3I8VmGj/wDGLd8UEUAVdo0pEvX0DjPYmsN7B/vn/1gKqrTgaG3Ig0aR5RwWY1VpsXfT1AnCVlxeSKOz/hGkUc8mgXzpRXOg0TUIOu/rilkijiw2D+0D5xlj1+lDCbYs/qFY4h+ExTPOLMJkPJyR74VKfvkzrNs468BEglgrvqZauCpLJKE1hU/2BW9C613toxrN2X+YfGSMBWmPwNWZtMIM0Au6bnOeqvqmozfvxWKnk9NgC/u9Gn1qU3UP3c+7oEaVxwbh5bXV6/P2EmWSavkBxy1+i4HWXt6mDQu236FGJc0yIg=="
+  "signature": "Hip76i25yUGrAo8F1aZAkaojsxGRqxHkqIVdsDM6agqMS6/un1jva6IDl21UqEa8Wpf5yz+UGpvKhFycpP6GW0ifimvgNdcqY5aA6722aFAEk5PiR/SrTdRhzfNxhIEiySVEasOaZObxUWJjtuscNSDCySF9lmXzmCn54Q+1xt59rxO1AFgJ9WUx2RGnhHE796Y+1pXdZUEeVHEMDZlz0GJszoaQ3wnE1464iL1oGAuW7aggl4TKVEbxy1gNPb8lp8Y+qS0/TUZTFat14U7FXsS60Y5IuGpYQRA2fFKyCr3IST2CDuQ2RIYmos+qrieM6+QBEQGLELydXBnlHPKbKw=="
 }
