@@ -1,0 +1,44 @@
+{
+  "channel": "stable",
+  "expires_at": 1800352754.0,
+  "external_files": [],
+  "force_update": false,
+  "generated_at": 1797760754.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
+  "notes": "",
+  "packs": [
+    {
+      "file": "patch_2.0.6.pck",
+      "files": [
+        "scripts/autoload/GameData.gd",
+        "scripts/autoload/PlayerState.gd",
+        "scripts/autoload/UpdateManager.gd",
+        "scripts/net/NetClient.gd",
+        "scripts/ui/GameHUD.gd",
+        "scripts/ui/MirCharacterPaperdoll.gd",
+        "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/TitleScreen.gd",
+        "scripts/world/FakePlayerActor.gd",
+        "scripts/world/MirActor.gd",
+        "scripts/world/MirMapRenderer.gd",
+        "scripts/world/NpcActor.gd",
+        "scripts/world/PlayerController.gd",
+        "scripts/world/RemotePlayerActor.gd",
+        "scripts/world/SpellEffect.gd",
+        "scripts/world/WorldManager.gd"
+      ],
+      "id": "patch_2.0.6",
+      "platform": "all",
+      "required": true,
+      "sha256": "4e9e7b4067530095b6705ca8b74563528ab9efd72d1d301709e3194fb6ad705b",
+      "size": 883760.0,
+      "url": "https://raw.githubusercontent.com/Visin1991/Mir2Rebuild-Releases/main/v2.0.6/patch_2.0.6.pck"
+    }
+  ],
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "OTZrNpOvoHZM6RHe8+6+pqPqZ86p2DBHwWmHkF5Xqt5cQ9SaX6iuwjFmfPIHlQvqZHU8yyf3ptY7WjxcN6WxoaFbf3Hq/VJk9XgffArwI2Xt2Dd7P+u9DTGTjwMidxw1yOSszhkXTlqnshR0eP+hZ1ZdlRZjfAKUQk9GRe1qntMQzSREmpyvBSlcdcE8HX/9IDP/S5s9rA63UUVg8oP7IU185m9MCIcQynQ1LY5nanuTh7KOesK/HOXCtM0Sog7vXvEJLbuydtJAF3/6cm0nSALjM4OKG7kiBCoPhMolQh3h0S/CbKr9OybVO+LKCH2mBCaSP2JnlX7lJQ82sKe8VA==",
+  "version": "2.0.6"
+}
