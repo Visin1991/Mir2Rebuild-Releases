@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "version": "2.0.23",
+  "min_engine": "4.8",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.23 新服首季: 恢复全城NPC与8大元宝NPC、经典WIL法术与团战火墙/流星火雨、PK/行会战阵营色、低阶装备隐名、手机48ms掉帧根除、老玩家体验合批优化、AI呆瓜全修",
+  "generated_at": 1797780746,
+  "expires_at": 1800372746,
+  "platform": "all",
+  "packs": [
+    {
+      "id": "patch_2.0.23",
+      "file": "patch_2.0.23.pck",
+      "platform": "all",
+      "url": "https://raw.githubusercontent.com/Visin1991/Mir2Rebuild-Releases/main/v2.0.23/patch_2.0.23.pck",
+      "sha256": "73b16cd0671e0a7bbed37099f18c7db78506f87f701b3070b5ef849482064a98",
+      "size": 1267244,
+      "files": [
+        "scripts/autoload/GameData.gd",
+        "scripts/autoload/PlayerState.gd",
+        "scripts/autoload/UpdateManager.gd",
+        "scripts/autoload/VirtualSociety.gd",
+        "scripts/core/WilRuntime.gd",
+        "scripts/mcp/McpBridge.gd",
+        "scripts/net/NetClient.gd",
+        "scripts/net/NetProtocol.gd",
+        "scripts/ui/GameHUD.gd",
+        "scripts/ui/ItemTooltip.gd",
+        "scripts/ui/MirCharacterPaperdoll.gd",
+        "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/TitleScreen.gd",
+        "scripts/world/FakePlayerActor.gd",
+        "scripts/world/MirActor.gd",
+        "scripts/world/MirMapRenderer.gd",
+        "scripts/world/MonsterActor.gd",
+        "scripts/world/NpcActor.gd",
+        "scripts/world/PlayerController.gd",
+        "scripts/world/RemotePlayerActor.gd",
+        "scripts/world/SpellEffect.gd",
+        "scripts/world/WorldManager.gd"
+      ],
+      "required": true
+    }
+  ],
+  "external_files": [],
+  "sig_alg": "RSA-SHA256",
+  "key_id": "prod-2026",
+  "signature": "QJHATnQVTmGdUa8AMZzp/uW2NOPPehjutC45YmlP3cSh1vCOa9T84ToeG6dDYZIHtV2dzkmtDISlb3U3SjwkupB/wJeEbSqoAhAYddQu72/b4sjzjAgkCCzhX1WDYzlAW4CoXwhyyiwBDftd930rd4l1p7NHA3IDLJH8y28DmhVavmkKDz9e659G31vw28nyLfczO8wzDEVVMWywEN4tszhNLam/qn2KHq8sseY6AVMwA1THycavVF/oB5XJnuxaOH4XIwMnPONptUu212UGe//THrX2yppg30oRYeJLUp78nTDAuP0jqLU/3JRv5+FzlNnrLobF8R5lj6BfIpMrmQ=="
+}
