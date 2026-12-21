@@ -1,16 +1,18 @@
 {
   "channel": "stable",
-  "expires_at": 1800455867.0,
+  "expires_at": 1800456953.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797863867.0,
+  "generated_at": 1797864953.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.75 热更：实装怪物真实分流攻击英雄（战士英雄42%/法道24%承伤与受击飘字）；实装魔血石权威自动回血回蓝（大65/42、中36/24、小18/12 每1.5秒）；魔血石降价至小5/中12/大25元宝（金币5k/12k/25k）；合击搜敌扩至12格并补齐无目标/未就绪屏幕Toast提示",
+  "notes": "v2.0.76 热更：修复下线重登主号/英雄残血(权威上限同步)；修复龙源血路/魔龙血域进图冷却失步卡死与贴传送门落点；怪物贴图检测零解码加速进图；修复背包给英雄物品无限复制漏洞(服务端原子转移)；修复玛雅/雪域/火龙/猪八/猪九/地狱传送卡与387图扫查问题(补齐火龙殿/雷炎/天堂地狱/雷岩/封魔道刷怪与串联回城传送门，治理地下宫殿刷怪过载)",
   "packs": [
     {
-      "file": "patch_2.0.75.pck",
+      "file": "patch_2.0.76.pck",
       "files": [
+        "assets/data/db.json",
+        "assets/data/world.json",
         "project.godot",
         "scenes/TitleScreen.tscn",
         "scripts/autoload/GameData.gd",
@@ -44,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.75",
+      "id": "patch_2.0.76",
       "platform": "all",
       "required": true,
-      "sha256": "83e841cab8038d035963e503c72fc4fdbc165bdbd9cf28f77306c6f744d617b2",
-      "size": 1592604.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@777d6d5/v2.0.75/patch_2.0.75.pck"
+      "sha256": "a3018ed2403ed7433053b8c02a5930e8d2e70c28cb26baa5c721e8b852e08643",
+      "size": 4169176.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@ef7c422/v2.0.76/patch_2.0.76.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "FHnuJIAqak885Xm9gLrxGY5tYwE87MlVXSqY5Dz4hfEbb6LU+O0Zfzg6SM8p80KiSsUlx/OcGnWCjkLpPrFBTWX9yPRh7ORBR/3uwqtOl8Xt5Gyetj2a/HkTP2qDFiWg6qriOhjWcekr88dcm1W9lhclX7LcC/9AYpd9RQk2ZaE42+8gwNXQc5P19r6eeayaMhE3EDS9Gm+eJcXit2wUzMkFbmbVY8OGxKgQCy332+4gZt/bWj+VJ2wkN5f0y7A7w+7cwHLPs2iEuSN6+D05Y/kLB7mvvsC4K1ZysO2HDB9T+wfpv8zujBEv/DPsFX4rYauIHml+q3nXeHkFcJZ36g==",
-  "version": "2.0.75"
+  "signature": "ApdpCL+CcuOEZdt2EF9eUmjHGhu+BAjwHo1QbIQpku8tpUtzFh/WLtw27TISUEHWl5NBuMtcCY08MaUyy9tcl8Nn3bA41cwP4/QueZ6vyVhP2GctxJ/M6YOzggWTQ0mh2nuckzR8CUw5YdO2cNkc1TiNar9W7KrbGkLupWb8crYGHlBwQbkFH22t2iPpp4bE4Am9US4Su+q161Mbd0RYDj6bCiXc/WgwIv8r2rHz5O1wT40FAqLAHmCXhNugdrmCtIs7oRF6eBNBzAmtmJSpa8NDiB8Z3YU6Rquj6y8k4wFwgG8dGtlF4NuBCSVWqid8ElsqZ0OdFZWCzXu1LPaVzg==",
+  "version": "2.0.76"
 }
