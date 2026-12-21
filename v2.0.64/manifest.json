@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.58",
+  "version": "2.0.64",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.58 紧急修复：解决v2.0.57热更后GameHUD语法错误导致UI消失+重构战战合击「破魂斩」金橙双刀十字斩特效+挂机新增「自动释放合击技能」开关",
-  "generated_at": 1797844294,
-  "expires_at": 1800436294,
+  "notes": "v2.0.64 紧急修复：合击改为真正发送权威服务端 C2S_HERO_CMD combo（根除无CD无限连发+无真实破防爆发伤害），桌面与手机合击按钮新增 25s 倒计时锁定",
+  "generated_at": 1797847630,
+  "expires_at": 1800439630,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.58",
-      "file": "patch_2.0.58.pck",
+      "id": "patch_2.0.64",
+      "file": "patch_2.0.64.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@30aacc6/v2.0.58/patch_2.0.58.pck",
-      "sha256": "9cfea73a760ea72b836cd703c6863018b8fca7211f22e1637d3bc82bf706b28e",
-      "size": 1504340,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.64/v2.0.64/patch_2.0.64.pck",
+      "sha256": "683c441625d8be706a7548610b4cdcc120b3c39796699e2fcf5525f59eef3aeb",
+      "size": 1515796,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "QI/7Kna2btLR8vOvTS4F8Brtsy5s3/i0PlJ/MH23599CesRwTpDVlfIOzQIp361W5ZhvEjx2cuFU23fBg+xSAd9SM6DVppEeufF0vZF8IcQIrWINDAq27E+zolDHUWqrmbSdS7kdANjyGrGE6g9x3lGg2F3DFz0Zd37ERxJvbbEVc6qhI3NntbHmwVmFycFiShv7ECaZCyNJf5EvonC9kKb/3t6g38AEfx4wPF9fjQtaLBN/4zI6O1KcVRHtEvkNmgkXVUy+q4BmV3+x1uJotBt8h2x7GAwBWxOt3AaYXvqwMJbM3jAUrD/reiZ3A2yWuRU2fUtUxP/G2FP5nakuFw=="
+  "signature": "WRuc04t9kRJpbXbijVXlpcLhnP3ox88DOttXgCxrBWPCTHpG0SxbRs2mtDRinNEd5IR9mfMUG1XHG7BiWlsCTqzFFa5XRiJBkaWKfPTtFslSo7F4nFMWH5yTuKvurBhtMwZr4wpzgNMcmRgfpq0oj9Aj3MnALH96eVtiZdJlmNeFKF+RDqTsirlW8BjuSXEg7L6Fb8GO7DmTTIzh8oIMY6g/GHE9+hr2XQBglVZOq8u5DIi+TCR45b9HXui2SqgOAqI/N7H8wY5t+afbpwf1xqLTYmBa7uQANo3FmixDIdCUqcAuDLshhgjPPwJ9d+o6mUGIZYhivNSisZxSMyhhjA=="
 }
