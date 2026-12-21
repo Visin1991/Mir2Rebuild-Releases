@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.71",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800451108.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797859108.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.71 热更：土城安全区收紧至石砖地板八角范围(319..342×321..341去四角)；合击怒气实时逐点同步与首帧初始化显示+点击提示；修复UpdateManager持久化锁死旧版本热更URL",
-  "generated_at": 1797859108,
-  "expires_at": 1800451108,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.71",
       "file": "patch_2.0.71.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.71/patch_2.0.71.pck",
-      "sha256": "46d84a25b69a2def1269101b0f28f144fc2af8c635a3a3964d691cbf6d648f74",
-      "size": 1554152,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -49,11 +43,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.71",
+      "platform": "all",
+      "required": true,
+      "sha256": "46d84a25b69a2def1269101b0f28f144fc2af8c635a3a3964d691cbf6d648f74",
+      "size": 1554152.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@71341c9/v2.0.71/patch_2.0.71.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "pBrh+DA5dLnps5fRD3Z/coFOKJhvdUiUMK/JLO5S/rXYre5++hXB870ym3Hl4LVemj1y1kLYaocqZtiYbgI7PvV1L3HL+F2Y6xwyvFBmrCPBVTOT63VbOZvCY8zS887h0qcs65OSMv04eNm5UafbkbzsG/FT7t6HX6E4aV06/h5ZaEZBfpc/agEXR6Eb7wimg+zQGK+pBXt/5Oh36a+yRTVvgueLLQKPQXAEJdL1CWbXAgy2FRkpkwxIEbs2ghMzCB1I7xi/7HSm68+1XIwh5r++5wbfKXQKo3Y2cDvntUr5nPinUvmzyxwfKdrlHBT92w5SV6cmc5q+ymPcM8ab2A==",
+  "version": "2.0.71"
 }
