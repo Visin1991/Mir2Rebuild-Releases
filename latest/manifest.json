@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800463580.0,
+  "expires_at": 1800465628.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797871580.0,
+  "generated_at": 1797873628.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.77 热更：修复随机传送石/卷在线本地抢跑与跨图坐标残留(如D2013)；移除客户端未开放传送卡D717(石墓)兜底并修正D515/EM100/HERO1出生点；全面审计41张高阶/洞穴地图，20张地图出生点移至远离传送门>=4格的开阔可达区；藏宝神殿(YB_DIXIA)补齐21只祖玛/白野猪怪；随机传送升级为256次避门+防死角采样",
+  "notes": "v2.0.78 热更：修复旧版APK进入游戏时GameHUD._build_ui缺失get_hero_combo_cd_left导致的SCRIPT ERROR(保护后续更新/回收/换装/水印面板)；修复Android手机聊天与认证日志【】变方块乱码(U+3011)；修复移动端普攻/技能圆环按钮文字偏移；隐藏客户端聊天及区服抽屉默认明文地址；缺资源包时给出明确导入提示",
   "packs": [
     {
-      "file": "patch_2.0.77.pck",
+      "file": "patch_2.0.78.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.77",
+      "id": "patch_2.0.78",
       "platform": "all",
       "required": true,
-      "sha256": "db3feaf6a8cf31b830a25e867fe791627eb9902b8505447fc8f6be5481952e8f",
-      "size": 1600028.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@758af04/v2.0.77/patch_2.0.77.pck"
+      "sha256": "51a8efd1ee8c1e5248965574885876b4a2e59eb62e0c586a69eac8e2bba1c90a",
+      "size": 1601276.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@bd6c59d/v2.0.78/patch_2.0.78.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "RVuLhif70DijxGbQaBc41zsQtYMNBVmUF2j8MQHbg5ijnR7ufzYNTLAr4iLQhyFg8eBtC9MzEwHibWotmYc9nNELQA9kcD1zXtkkyqyPd+sgGI9zImWRUrr3VeXHyNanRzQzukzha/JZpuilJyrNKnopemq9zNYZaDp+OU1r9yOog4+8re+jzgowsDyXY1C/zBWtESm5wMjJQnfxMvhFpyPIgzqZJAe6/eEF8efn7GHgiu4gMgxaDK6qNs4KsAWhXpXivSXNqcSdmv93rQkz+bsyihVSAui3KlLMz5ZsSwGiIAhiFk6URs0dd7sk0TtDuICGsnAEqtCaCUtlIidSIw==",
-  "version": "2.0.77"
+  "signature": "C/9Vbm40OeKMxUMKjoywXFkGwCljBcOS7sW+G2hbqtmxw29CPBGzJCliXoxKF85TYgcrioxheRRmbon61NGI60/vq5gIqHIgMm4YiFm9aSxp55XIp1MnJewfEahAuuf01i0Qu+dlTOPCpprTckWSiaX9yIeP6Tfbb2Dvlvfey3wIy7ASmlJ1Lg/Y07kroQqwjsH8nzUstFur8P9ZSulJLdeoh4gM5jYj3OREzZDIB0Lp8rv2y7juDIuCT3rht9Lm5hWdL0Ihaeuj/VPhZUAutfCLGPVvjPkOGlYXNz52fJJq3snnMem9higxFmo9kHA/2VaCpWP2YPZIlXzM9NY6JA==",
+  "version": "2.0.78"
 }
