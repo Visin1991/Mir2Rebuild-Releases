@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.50",
+  "version": "2.0.51",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.50: AI社会化Phase1与4层记忆引擎上线（真人识别/零空闲social_ev/道士治疗队友/屏蔽在线假聊天/服AI切回权威RPC/按图活跃发言/真组队）",
-  "generated_at": 1797837230,
-  "expires_at": 1800429230,
+  "notes": "v2.0.51: 经典传奇头顶说话气泡(本人+!/!!/!~前缀)+互为好友私聊(6次/小时)+AI五阶地图分流推进牛魔/魔龙/石墓5+土城闲聊活跃度提升",
+  "generated_at": 1797837987,
+  "expires_at": 1800429987,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.50",
-      "file": "patch_2.0.50.pck",
+      "id": "patch_2.0.51",
+      "file": "patch_2.0.51.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@01bf8ca/v2.0.50/patch_2.0.50.pck",
-      "sha256": "1d76753c68aeac57d821720a4bccb4538fea414ab6d648290e6e404352d1e305",
-      "size": 1486420,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.51/v2.0.51/patch_2.0.51.pck",
+      "sha256": "7ec60dd1dd8b98c12cf8a437d265359f7e7010e113a01c2e48300101d6a91e18",
+      "size": 1488436,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "mIaoZ7Ij658p8QKbiaXytR0dZzdj4acBHfa5Mjtu+5wgTNb/Ax+GK5Go6j1CfO4wv5wu9x/xeLIr8Gsl103JcCSQXyN3DhdYadwvR3i8+rb5ucXlEmlLDnWHl5AjhmlJrf75fgQH0X4PkeXd+fUoA5agp9mHhKish+WBzLjzmEFdQvOJ7SVcmPAObdUVSO2FbGcrRTB9aaVJZGxsdv15Tk0Odvl/rWwEklDJLmZjJaM0sh4DllaLRQhEwlzWb0v+/Pg+7DD1A25tLxDssVl6D8mztjSX63I9F/aPNTSwlYnVf81XSbLwdwDpzalPieDxsBYclbwPFsXNwHQ8h0XxyQ=="
+  "signature": "Kem0MrqQkAXvk3jCE1lo1rdJSuRqiSt6OneHzleAz5Nlw0kdtBNet7GVH77LqHOdSjm3qFrQvq0Xu69tw3jibeHQRxLLzADbfwRojrkl7DPiSyR1Z1SHo1w/7/lstCP516oWOhNFZY7j6ZO6CV591HQJtgNJ5euJjf/QmfdnhoSYYekyrZcX7dVDsQwWD/9OEr1dgojVtABZpz9awYFnhJGZonXy09jRz7V+Dc5rrou/7TsRl8CoycbF+4O30QbM1BGrNaVCsSiZDSkeHpslCEr/FoWV68DzLaOHghLQn9rAtB9cKsIRpePF9SNNOs1xHh/UMRFNotfa5n492zhdlQ=="
 }
