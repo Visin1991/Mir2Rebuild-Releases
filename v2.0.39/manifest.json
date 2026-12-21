@@ -1,0 +1,52 @@
+{
+  "schema": 2,
+  "version": "2.0.39",
+  "min_engine": "4.8",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.39: 移动端红药/蓝药按钮自动放入背包药瓶图标与真实总量，用完自动切换",
+  "generated_at": 1797827087,
+  "expires_at": 1800419087,
+  "platform": "all",
+  "packs": [
+    {
+      "id": "patch_2.0.39",
+      "file": "patch_2.0.39.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.39/v2.0.39/patch_2.0.39.pck",
+      "sha256": "cb18e5f00b53adde3bc94837e7be61a1962129c27649b333e8d94b0cce2501d2",
+      "size": 1363572,
+      "files": [
+        "scripts/autoload/GameData.gd",
+        "scripts/autoload/PlayerState.gd",
+        "scripts/autoload/SoundManager.gd",
+        "scripts/autoload/UpdateManager.gd",
+        "scripts/autoload/VirtualSociety.gd",
+        "scripts/core/WilRuntime.gd",
+        "scripts/mcp/McpBridge.gd",
+        "scripts/net/NetClient.gd",
+        "scripts/net/NetProtocol.gd",
+        "scripts/ui/GameHUD.gd",
+        "scripts/ui/ItemTooltip.gd",
+        "scripts/ui/MirCharacterPaperdoll.gd",
+        "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/TitleScreen.gd",
+        "scripts/ui/TouchControls.gd",
+        "scripts/world/FakePlayerActor.gd",
+        "scripts/world/MirActor.gd",
+        "scripts/world/MirMapRenderer.gd",
+        "scripts/world/MonsterActor.gd",
+        "scripts/world/NpcActor.gd",
+        "scripts/world/PlayerController.gd",
+        "scripts/world/RemotePlayerActor.gd",
+        "scripts/world/SpellEffect.gd",
+        "scripts/world/WorldManager.gd"
+      ],
+      "required": true
+    }
+  ],
+  "external_files": [],
+  "sig_alg": "RSA-SHA256",
+  "key_id": "prod-2026",
+  "signature": "ZOZIa2Q35wG4acML7npdKb/YA/R8tBNMT6LVt5ppShMAvNqQMVZQy8wG79xTkyq+gtWsETYbsleVqvTmWj+EWedOJl0JlvWkApp73CjMZ55C4lE1WxQaGkI9QVJG1LQyp28lJCJZVENvGwsenIMWEnVi9D5eDhoVu624MiUF5PbwwzyuUK6iqSj6mntlz4+2zHO9EUvQ6CANo135Ic08j4iq1pPFlK9avkH9h9QAFapZ6GEidJDU+2X8+rl4iHh8ERFsA8rXRA9RvH5uHAuy+qyAG9sNvv/+zrbGN/tVov6eTJTxDP7U2D7u+0+Fu8ma7ArNNVZZkEAVl/fO9IAFgw=="
+}
