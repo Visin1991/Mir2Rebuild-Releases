@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800443321.0,
+  "expires_at": 1800443792.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797851321.0,
+  "generated_at": 1797851792.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.66 热更：强制重载WilRuntime彻底修复藏宝图NPC斜切黑梳贴图BUG + 仅真实装备可触发首曝(剔除技能书/礼包误触发) + 明确标注「对应装备主属性+1」",
+  "notes": "v2.0.67 热更：主线任务领奖改为服务端权威发奖并云端持久化quest_claimed（彻底修复重启反复可领但领不到的问题）",
   "packs": [
     {
-      "file": "patch_2.0.66.pck",
+      "file": "patch_2.0.67.pck",
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -36,17 +36,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.66",
+      "id": "patch_2.0.67",
       "platform": "all",
       "required": true,
-      "sha256": "01c8fc3a1f8a485c2d199b5a7495c42e69e6c82bfc9374af853c3a31ded3001c",
-      "size": 1518292.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@669da88/v2.0.66/patch_2.0.66.pck"
+      "sha256": "814b7317871fd63f5bf4b5aa791f482dfce3401be8fd71051d3a3cf31beb4e1b",
+      "size": 1520532.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@33aa227/v2.0.67/patch_2.0.67.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "qVHWbb23fP39oKKphV+PIzUlN4Ffv4xEj3JU6nTHmGbe9R8NZEShU2cLTZEnharrX3rxe6nQPi2h0yW56Tm3+kPlk+3jdd+S5ZWNJ00PJoWuL0Ky5TVipa9Y7gg6BxOu/5b66UPSvuqJzkfw5mfzXsanh38qzsFdbH6Nx5P1x1xbFQsjg1HmQnYUhOt84KDb/0wC6dJ2YRmckJbBZP7KQqNUkmJifA/pA6zsBGJOkWwieNcefIbS9LLoEqcnhxlCxNxnXyPJ/cX1rHSASb7vcaLS/QRl1MYKVoB6kVpwUzmXA+qOLjnLoftlgCNTIUcEUZ8LNnO7THtust9mNB1zBQ==",
-  "version": "2.0.66"
+  "signature": "jaHhGVKKQ8XnYXzuYFwZguQBbs9r5xhbvOPOkmvOEnCh+v6bsRhONRRkGhIjwaRp1cTy3ipm+6M/35Mk+UMltwXUzf+Q4YALdWgFpHw4nvl+dJHLLpWi6wY/TilJatptRwGErJajSl5jyMLYu7yo+3dFwjSY/bAoxm9BSZItKM4JGfZyZXs0En/HHwZLXQoDHmvJPdMCL7inu9zj3sN12NObRetPzxee7PN8cIJPDkHjrzMAAAyd27tOnmaz40B66KEByF9meEoeqQYu1iOr6Jqhv2cYHbQg90pTAU4W5evJI5RZDnj95x88++i4lIBgjNQPKZKc7kGQnhl2ODZHvA==",
+  "version": "2.0.67"
 }
