@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800453462.0,
+  "expires_at": 1800455867.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797861462.0,
+  "generated_at": 1797863867.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.74 热更：修复手机端右上角小地图标题撑宽导致「大地图」按钮与地图被裁切无法点击；修复服务端存档清洗丢失任务已领取状态 quest_claimed 及土城试炼 4/5 进度未同步 total_kills 问题",
+  "notes": "v2.0.75 热更：实装怪物真实分流攻击英雄（战士英雄42%/法道24%承伤与受击飘字）；实装魔血石权威自动回血回蓝（大65/42、中36/24、小18/12 每1.5秒）；魔血石降价至小5/中12/大25元宝（金币5k/12k/25k）；合击搜敌扩至12格并补齐无目标/未就绪屏幕Toast提示",
   "packs": [
     {
-      "file": "patch_2.0.74.pck",
+      "file": "patch_2.0.75.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.74",
+      "id": "patch_2.0.75",
       "platform": "all",
       "required": true,
-      "sha256": "08078c3b7c9e7677d59a0472e7e58d7f0eeb9d82261e19966bea7bd6ff4ba0b7",
-      "size": 1589852.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0c8d38c/v2.0.74/patch_2.0.74.pck"
+      "sha256": "83e841cab8038d035963e503c72fc4fdbc165bdbd9cf28f77306c6f744d617b2",
+      "size": 1592604.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@777d6d5/v2.0.75/patch_2.0.75.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "Qce2P/AT8x9optn1CuW8NJEG+a6lfmneUKhMXdX8gDlx4mNFdcj73xD6pStJNz0nYa2711s3xIVOvmCOOFs9FH1IjYiC+ipEIyl1eOX/EGxwk0Hr4IlprFx0dA9C79svadMf1IuOwVGmUnBYBL4G8smoRuIl5jIHL8SWJhV0KDi2xai6qpXvxqZTxwTpCYd0DzTCxlTRKe3Z4YO7pW7z1yQ8G0EcMEYP0KFPIC3CPBf0kUbq85njxubwqP9Xc6kHt5C2CMNw7bzv6fSoGAQUSXY7W8OL6HHIBat8E5ez1+UBsDvi8Fb3YMiEG3FOWEUkWHVVup4LHds6SXa9jR6/1Q==",
-  "version": "2.0.74"
+  "signature": "FHnuJIAqak885Xm9gLrxGY5tYwE87MlVXSqY5Dz4hfEbb6LU+O0Zfzg6SM8p80KiSsUlx/OcGnWCjkLpPrFBTWX9yPRh7ORBR/3uwqtOl8Xt5Gyetj2a/HkTP2qDFiWg6qriOhjWcekr88dcm1W9lhclX7LcC/9AYpd9RQk2ZaE42+8gwNXQc5P19r6eeayaMhE3EDS9Gm+eJcXit2wUzMkFbmbVY8OGxKgQCy332+4gZt/bWj+VJ2wkN5f0y7A7w+7cwHLPs2iEuSN6+D05Y/kLB7mvvsC4K1ZysO2HDB9T+wfpv8zujBEv/DPsFX4rYauIHml+q3nXeHkFcJZ36g==",
+  "version": "2.0.75"
 }

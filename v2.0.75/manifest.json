@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.75",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800455867.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797863867.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.75 热更：实装怪物真实分流攻击英雄（战士英雄42%/法道24%承伤与受击飘字）；实装魔血石权威自动回血回蓝（大65/42、中36/24、小18/12 每1.5秒）；魔血石降价至小5/中12/大25元宝（金币5k/12k/25k）；合击搜敌扩至12格并补齐无目标/未就绪屏幕Toast提示",
-  "generated_at": 1797863867,
-  "expires_at": 1800455867,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.75",
       "file": "patch_2.0.75.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.75/patch_2.0.75.pck",
-      "sha256": "83e841cab8038d035963e503c72fc4fdbc165bdbd9cf28f77306c6f744d617b2",
-      "size": 1592604,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.75",
+      "platform": "all",
+      "required": true,
+      "sha256": "83e841cab8038d035963e503c72fc4fdbc165bdbd9cf28f77306c6f744d617b2",
+      "size": 1592604.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@777d6d5/v2.0.75/patch_2.0.75.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "FHnuJIAqak885Xm9gLrxGY5tYwE87MlVXSqY5Dz4hfEbb6LU+O0Zfzg6SM8p80KiSsUlx/OcGnWCjkLpPrFBTWX9yPRh7ORBR/3uwqtOl8Xt5Gyetj2a/HkTP2qDFiWg6qriOhjWcekr88dcm1W9lhclX7LcC/9AYpd9RQk2ZaE42+8gwNXQc5P19r6eeayaMhE3EDS9Gm+eJcXit2wUzMkFbmbVY8OGxKgQCy332+4gZt/bWj+VJ2wkN5f0y7A7w+7cwHLPs2iEuSN6+D05Y/kLB7mvvsC4K1ZysO2HDB9T+wfpv8zujBEv/DPsFX4rYauIHml+q3nXeHkFcJZ36g==",
+  "version": "2.0.75"
 }
