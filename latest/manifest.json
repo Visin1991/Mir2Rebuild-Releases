@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.35",
+  "version": "2.0.36",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.35: 修复战士隔位刺杀罚站不动(0耗蓝+破防)，激活权威服怪物巡逻/追击AI，重构经典原版战士攻击特效",
-  "generated_at": 1797818860,
-  "expires_at": 1800410860,
+  "notes": "v2.0.36: 补齐权威服怪物近战攻击与受击动作（转向挥击、音效、红字受击、闪红/硬直），共享冷却防双倍扣血",
+  "generated_at": 1797819490,
+  "expires_at": 1800411490,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.35",
-      "file": "patch_2.0.35.pck",
+      "id": "patch_2.0.36",
+      "file": "patch_2.0.36.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.35/v2.0.35/patch_2.0.35.pck",
-      "sha256": "7a6daedcffcb18a86dae63eefd175cfcd67d07cc97244375a54c8c55a473b130",
-      "size": 1308420,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.36/v2.0.36/patch_2.0.36.pck",
+      "sha256": "96a43826b6a481ed7f7ede464f9cd255e31443a96ecdaf1c055170df3a7f8a54",
+      "size": 1311012,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -47,5 +47,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "agHHj5AenANTIkDnNafmMBiME6ydWmzdXh2sRLIol6xO9Jp9g1E6JxcPOu1vtOTzMXLJAuyntDdj1Nncrr/GYWfc5Tdw+xBqf2bzfxNa90xxGD9jGhmEfLKhWTna1TLI6PEKYcPJEPKChvZoDNL6dQZGakwi7PIhLCwAEHuE7/IYOLU5SOMwYIyN0t2yNZz03Z40lzwJR1rqN6OogdToM6+lAq4XYHULzkEJmtmhBqo9dpOugxvno6B3jNdsAwGNvpp5lFBoMSLpENuZ2EeNohx2qBgDMT1zkutKK7TfY/F3SDbbJrlMvCojClFj/QFBBmL9qU7j4ucOfFJW9FE+3Q=="
+  "signature": "DeP8MD2lXcjTNiCdWJPAxK8Zybpa4dxL0gQ5ts4mZ6wDsyzfKJWHrA0BbnNUa2ZntEpdfknYvNglly956Vo/xFlFd/dwP9LikWKTIMRfLtRJFIzcVjQ/vxE04igabwMMTZWUCx4xs4PeXGwzlgmFUw1dz5nD12ED60hpBvhIlYqXGM2DJEXcr+uZmgwM3Ig/I2oxmzOmdxkkz9U/ahXLtVTRIBplD/W+9Tc92kMyc7oH8qha33xe4vV7gD3lHV5fsiH1NJWmXY5avJg9/23xIDv7I16Sfma3DLsq5lfGvdf4yOotIbS9NL+BbGi9D/eO2W8aIiwK7Du4VyoFd2HDEw=="
 }
