@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "version": "2.0.32",
+  "min_engine": "4.8",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.32: 新手等级推荐与服务器实时人数分流，挂机时自动传送分流告别土城拥挤",
+  "generated_at": 1797815635,
+  "expires_at": 1800407635,
+  "platform": "all",
+  "packs": [
+    {
+      "id": "patch_2.0.32",
+      "file": "patch_2.0.32.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.32/v2.0.32/patch_2.0.32.pck",
+      "sha256": "a5266f61311465c68d68ff0aeab2d9816987e992040cd7b3559404bf29805229",
+      "size": 1305828,
+      "files": [
+        "scripts/autoload/GameData.gd",
+        "scripts/autoload/PlayerState.gd",
+        "scripts/autoload/SoundManager.gd",
+        "scripts/autoload/UpdateManager.gd",
+        "scripts/autoload/VirtualSociety.gd",
+        "scripts/core/WilRuntime.gd",
+        "scripts/mcp/McpBridge.gd",
+        "scripts/net/NetClient.gd",
+        "scripts/net/NetProtocol.gd",
+        "scripts/ui/GameHUD.gd",
+        "scripts/ui/ItemTooltip.gd",
+        "scripts/ui/MirCharacterPaperdoll.gd",
+        "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/TitleScreen.gd",
+        "scripts/world/FakePlayerActor.gd",
+        "scripts/world/MirActor.gd",
+        "scripts/world/MirMapRenderer.gd",
+        "scripts/world/MonsterActor.gd",
+        "scripts/world/NpcActor.gd",
+        "scripts/world/PlayerController.gd",
+        "scripts/world/RemotePlayerActor.gd",
+        "scripts/world/SpellEffect.gd",
+        "scripts/world/WorldManager.gd"
+      ],
+      "required": true
+    }
+  ],
+  "external_files": [],
+  "sig_alg": "RSA-SHA256",
+  "key_id": "prod-2026",
+  "signature": "iUnpPBaO2DeitSYq+nJkVNp+wsH9ZMiba7boSs9hSJ3Y0NTsX/cvv+i1YoaqrAg9jZs6/K0ssD2Q3VdN2hzUUeZaNXQl4WwyYXhB90mrRiDBc8jnRgd3+xtfzaydhNaiJgM7Tlb1/oK1Tb5Y5VhlOOkE0FMtvVCWg8vLofp77DwhZvaU9miosH4ggkDclTXRQ4GnJyicxsW5/IZR0VCqHQDzYdfGMo6Ig8J7XtL0Dg3globz5ZqdKPBO1aBUUcZtb05Jp03ZZpPQ1LL5K+ISSImGrA2jC7SARvdRyOXm/EtWhZqQnr2YeSO90JiXGm52sHIHle6XFl7N3Me6i0uxxg=="
+}
