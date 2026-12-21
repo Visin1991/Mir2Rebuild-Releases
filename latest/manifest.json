@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.43",
+  "version": "2.0.44",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.43: 修复热更后未重启进程导致旧UI残留RAM的问题(移动端提示划掉重开/PC自动重启)+土城自然出城波次与摆摊/同帮社交生态+AI无束缚经验档案",
-  "generated_at": 1797829067,
-  "expires_at": 1800421067,
+  "notes": "v2.0.44: 移动端右下角快捷键改为角色/英雄/背包+拾取 + 修复474件装备把攻/魔/道要求误判为等级的P0问题",
+  "generated_at": 1797829989,
+  "expires_at": 1800421989,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.43",
-      "file": "patch_2.0.43.pck",
+      "id": "patch_2.0.44",
+      "file": "patch_2.0.44.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@1a4522d/v2.0.43/patch_2.0.43.pck",
-      "sha256": "2ade6f4f12092776226ed35e3b42e5c9c7ac7d363f987b53e27ac20b801148ed",
-      "size": 1412660,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.44/v2.0.44/patch_2.0.44.pck",
+      "sha256": "780d33982cc34e62b2839e839f444863c52d1ce47e3c847ef1b669e890a75098",
+      "size": 1417396,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "P7QWPwIqXONJlVQ/8WtdzSvIEefZ9xpnVVi4m9T9dekl7V1T761k5y6Cj3ZxMBsIrY1MyYshn0SzelGNTj4L0uXf8oxPfvE/khd0pXxlV5nL5khCKymeS4Pxq5XhPgYpgHWtGN29RhHJaD50jmPXFlmMnCPPMJek1Ds2gPWV7YaBAbEyhgTVqCQ8YwSk23XiIJnbNsPZKymXOOSaipHSomyGuuBzamkNUWEAmx8vqUGCfR6NiOy0j/CKeSaexv89/g38A+zuaIqWbF8cgyuTs3uodmmOtKfCZhDjOZs9a2mHd/rum26HcFB0V7qLNgtxbhGDiFiOx+m4axbg0J7n9A=="
+  "signature": "jFdlhx6gNPzIWnmIvq1X/hJhG6EghK6rBP47vGS8fyBShcJkFN2uANJfwFy+FGWnKEpjkM/pko9kECsMYOXzQ4CeRTDIei6A802auoIc2XTwjZcntpizpyfOZEHM7b88XIyqNEzpt1YPHG6r6I9MwsFs7ogH5BUVW3NdCB42mNPnhy0Ul+EPaVsQOS1bCiSbeEagzbEG6U3DNF1f2w6XOVryClKkx41lkXfBSfJ7Azyc3khWnj92r2TjpElL/hplIGdHxKwG8JvBtB3f70QrHbQpgSOdtCCYHJzseO2IOI9xe4467WE/42cZT3rOuhWIlBn/Qq9BO29Pw0for2VsIQ=="
 }
