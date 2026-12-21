@@ -1,15 +1,21 @@
 {
-  "channel": "stable",
-  "expires_at": 1800447528.0,
-  "external_files": [],
-  "force_update": false,
-  "generated_at": 1797855528.0,
-  "key_id": "prod-2026",
+  "schema": 2,
+  "version": "2.0.71",
   "min_engine": "4.8",
-  "notes": "v2.0.68 热更：重构移动端操作轮盘（基本剑术圆框普攻、去白边圆形技能槽、青铜星纹空槽、合击0-100%径向怒气环及全套自定义图标）+ 修复合击怒气同步与热更脚本刷新",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.71 热更：土城安全区收紧至石砖地板八角范围(319..342×321..341去四角)；合击怒气实时逐点同步与首帧初始化显示+点击提示；修复UpdateManager持久化锁死旧版本热更URL",
+  "generated_at": 1797859108,
+  "expires_at": 1800451108,
+  "platform": "all",
   "packs": [
     {
-      "file": "patch_2.0.68.pck",
+      "id": "patch_2.0.71",
+      "file": "patch_2.0.71.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.71/patch_2.0.71.pck",
+      "sha256": "46d84a25b69a2def1269101b0f28f144fc2af8c635a3a3964d691cbf6d648f74",
+      "size": 1554152,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -43,17 +49,11 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.68",
-      "platform": "all",
-      "required": true,
-      "sha256": "fa3161412b1dc1e29297e80b78af49e6fc7543b157ff31f635388e45fef0bed3",
-      "size": 1548552.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@9d40ee9/v2.0.68/patch_2.0.68.pck"
+      "required": true
     }
   ],
-  "platform": "all",
-  "schema": 2.0,
-  "sig_alg": "RSA-SHA256",
-  "signature": "AG0OyNur8adm64zk+TyOHrcBAjg09NculhGv0gN099QhmBcg07ClG5zKTPx/6sEqi2M5gQh7YQFtLRbv/qIE/MHpOSZJLsSNsJ6XyiQzdTffKCKNQdH6WY1vIPbSqUb5+EJuL2nPNXUxG1lv6izPoYpYuzvY/JUqd3XP/NO7Knsqhq7PAYSyQQzeytUGEFaBrLF8fCHuJsmlol8e4VTu164TG+nrpSVGIM+2OqnTjIAcAP0KEF9PpgyQix1HLowBf7jleNf1CdaUDWxBWdEO8h8Ca3MO0M5uVyNJwtCvOiPrhemcG7qZpIKjxM9z1RQk1U3vVgwytwZvDaxzv+k+HA==",
-  "version": "2.0.68"
+  "external_files": [],
+  "sig_alg": "unsigned",
+  "key_id": "",
+  "signature": ""
 }
