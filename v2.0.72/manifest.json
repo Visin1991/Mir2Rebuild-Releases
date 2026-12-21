@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.72",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800452418.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797860418.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.72 紧急修复：彻底隔离PC端与移动端UI防止错乱重叠（先执行端型切换再同步组件）；新增无冲突 TouchControlsV2.gd 修复安卓端热更后仍显示旧版空/红药/合击0%的问题；兼容旧版单参合击接口防止崩溃",
-  "generated_at": 1797860418,
-  "expires_at": 1800452418,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.72",
       "file": "patch_2.0.72.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.72/patch_2.0.72.pck",
-      "sha256": "8d14f2fa819b65efb4656e46467804daf957fc52818f94eb7d24896ac89e73ff",
-      "size": 1588156,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.72",
+      "platform": "all",
+      "required": true,
+      "sha256": "8d14f2fa819b65efb4656e46467804daf957fc52818f94eb7d24896ac89e73ff",
+      "size": 1588156.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0ef2ca2/v2.0.72/patch_2.0.72.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "r1QsUWXyEExC44F3zdSJTZPAVsn8n37XlK07eXMimqMVTQ5FXP1Plj6e7n4eqod4oJyeGo1YdyQcBiL8MquiKPZ7xHj7TGPjLq62+7hfjEKMLXoy4fj0qXU4VfdwntvZ/OZ7FMrlvrBRKRkxS2m7cID/Z/1txBAv5ZHShp73YZrPLl8Jd4z1dOSfAsUVJlwZ8q1e9kQWjgQi6Nlucn8i2wmZt3Zm02DD95hGy/itvFOT8z6ASfXvJ/MAUdYlTbBU/NwnqZkumMjJV+oO23C+8awewz2C5+4ZJx9BYLvK1sau3iqqKUbsK26vOZM+FbAlM2DldIiOQ3nZYTNuIvDOEA==",
+  "version": "2.0.72"
 }

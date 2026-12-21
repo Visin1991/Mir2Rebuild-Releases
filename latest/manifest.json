@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800451108.0,
+  "expires_at": 1800452418.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797859108.0,
+  "generated_at": 1797860418.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.71 热更：土城安全区收紧至石砖地板八角范围(319..342×321..341去四角)；合击怒气实时逐点同步与首帧初始化显示+点击提示；修复UpdateManager持久化锁死旧版本热更URL",
+  "notes": "v2.0.72 紧急修复：彻底隔离PC端与移动端UI防止错乱重叠（先执行端型切换再同步组件）；新增无冲突 TouchControlsV2.gd 修复安卓端热更后仍显示旧版空/红药/合击0%的问题；兼容旧版单参合击接口防止崩溃",
   "packs": [
     {
-      "file": "patch_2.0.71.pck",
+      "file": "patch_2.0.72.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -32,6 +32,7 @@
         "scripts/ui/TitleScreen.gd",
         "scripts/ui/TouchControls.gd",
         "scripts/ui/TouchControls.gd.uid",
+        "scripts/ui/TouchControlsV2.gd",
         "scripts/world/FakePlayerActor.gd",
         "scripts/world/MirActor.gd",
         "scripts/world/MirMapRenderer.gd",
@@ -43,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.71",
+      "id": "patch_2.0.72",
       "platform": "all",
       "required": true,
-      "sha256": "46d84a25b69a2def1269101b0f28f144fc2af8c635a3a3964d691cbf6d648f74",
-      "size": 1554152.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@71341c9/v2.0.71/patch_2.0.71.pck"
+      "sha256": "8d14f2fa819b65efb4656e46467804daf957fc52818f94eb7d24896ac89e73ff",
+      "size": 1588156.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0ef2ca2/v2.0.72/patch_2.0.72.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "pBrh+DA5dLnps5fRD3Z/coFOKJhvdUiUMK/JLO5S/rXYre5++hXB870ym3Hl4LVemj1y1kLYaocqZtiYbgI7PvV1L3HL+F2Y6xwyvFBmrCPBVTOT63VbOZvCY8zS887h0qcs65OSMv04eNm5UafbkbzsG/FT7t6HX6E4aV06/h5ZaEZBfpc/agEXR6Eb7wimg+zQGK+pBXt/5Oh36a+yRTVvgueLLQKPQXAEJdL1CWbXAgy2FRkpkwxIEbs2ghMzCB1I7xi/7HSm68+1XIwh5r++5wbfKXQKo3Y2cDvntUr5nPinUvmzyxwfKdrlHBT92w5SV6cmc5q+ymPcM8ab2A==",
-  "version": "2.0.71"
+  "signature": "r1QsUWXyEExC44F3zdSJTZPAVsn8n37XlK07eXMimqMVTQ5FXP1Plj6e7n4eqod4oJyeGo1YdyQcBiL8MquiKPZ7xHj7TGPjLq62+7hfjEKMLXoy4fj0qXU4VfdwntvZ/OZ7FMrlvrBRKRkxS2m7cID/Z/1txBAv5ZHShp73YZrPLl8Jd4z1dOSfAsUVJlwZ8q1e9kQWjgQi6Nlucn8i2wmZt3Zm02DD95hGy/itvFOT8z6ASfXvJ/MAUdYlTbBU/NwnqZkumMjJV+oO23C+8awewz2C5+4ZJx9BYLvK1sau3iqqKUbsK26vOZM+FbAlM2DldIiOQ3nZYTNuIvDOEA==",
+  "version": "2.0.72"
 }
