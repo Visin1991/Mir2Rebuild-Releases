@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.49",
+  "version": "2.0.50",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.49: 记忆套移出战力/套装保护计分（属特殊传送装）；服务端同步上线祈祷/记忆/虹魔常见件各留1件多余自动回收 + 3天双倍赎回",
-  "generated_at": 1797836206,
-  "expires_at": 1800428206,
+  "notes": "v2.0.50: AI社会化Phase1与4层记忆引擎上线（真人识别/零空闲social_ev/道士治疗队友/屏蔽在线假聊天/服AI切回权威RPC/按图活跃发言/真组队）",
+  "generated_at": 1797837230,
+  "expires_at": 1800429230,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.49",
-      "file": "patch_2.0.49.pck",
+      "id": "patch_2.0.50",
+      "file": "patch_2.0.50.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0fb4277/v2.0.49/patch_2.0.49.pck",
-      "sha256": "6e62553c7bbfe5cce0196174feb06b9cc3f6ee56fda7e8ab296559014b7d4ed4",
-      "size": 1479764,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.50/v2.0.50/patch_2.0.50.pck",
+      "sha256": "1d76753c68aeac57d821720a4bccb4538fea414ab6d648290e6e404352d1e305",
+      "size": 1486420,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "pnQV9VzqTpwZ3izKarnq4P3KO8FV4HUR7TrraD0JTGKGo0zh4LkVzf+bbCF8LY49AMkXI6O56Izoz8m0KVuEMP7DIWzARrRa0px0+8OSEcuURpvmWuOMPTdom3lWC3pXiEjkZ7FQX+KdASEK9TXVAEFQ6Jat3M2sgxMBylo+DKRVvblLv7YKUYm9mISQ7lB84154Xua3z+/S1TsyIBMFfd3nQHUJgwsaa2lVzNoyJxI7jiuRw6Z5xdAfNA6LUBsSSTZqLqoo38AzGNh6M4hosviWdhJVc4gZ3msa++9ohq9OmIMTGgtpux+TwE9ykyTaBrauuQnNvAXX3Xba3pRXfg=="
+  "signature": "mLfh+x3ip9xPNuKdMGkbWawvQvSQzAAwQW7fJyCaKOztH2u9yU9DtvxWHNSf9c1Q8Sky5BRrIC9I13BlP2Ktr6AnMnrfhGYmvhk1HYpt3KsHGZIO7P/y/87J8sJ529iFpumNcVpVPeZLt96pwJjeiK1hGJ0lr4HLkFynSJ5IUUBoGwthrUcp0wpd4Wuf9FwcnRCYItbIG51uZlW9shRk1o8w7pNWWahqTHa61czWUbtcTIoJ7gqSFdNKGTXbRHPu3bBDg+CKUbcZKMf8rj61pkEOwqUgXyIQ+sCDgKc6ECxTYBDpfgl1LOGSHjqI6wpW6nSaPhuLgpMHFMmgMgIJaQ=="
 }
