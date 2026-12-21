@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "version": "2.0.47",
+  "version": "2.0.48",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.47: 修复挂机寻路中途遇怪不打、非得到目的地才打怪的问题（中途14格内顺路接敌+远追遇近怪自动切目标+隔墙绕远不误拐+打完续行原目的地）",
-  "generated_at": 1797835688,
-  "expires_at": 1800427688,
+  "notes": "v2.0.48: 修复挂机寻路中途遇怪不打、非得到目的地才打怪（14格内顺路接敌+远追遇近怪切目标+隔墙绕远>20步不误拐+打完续行原目的地）",
+  "generated_at": 1797835819,
+  "expires_at": 1800427819,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.47",
-      "file": "patch_2.0.47.pck",
+      "id": "patch_2.0.48",
+      "file": "patch_2.0.48.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.47/v2.0.47/patch_2.0.47.pck",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.48/v2.0.48/patch_2.0.48.pck",
       "sha256": "e18e503e462dac59def13cd36401fdbf07e2a9aa826b6cf6b3d75243d99e9047",
       "size": 1479700,
       "files": [
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "N74IzcJMY6WZyUW6GJDhu9hxG1lggpwJ4j04lfxOaVKgj8Umkpsmtf4EsNf0HAsSB5Cnzgk6DZOjpTXecP9+loYy6zK08kNK9LzU6zT024fmi26pv/hed/G/ELbkCQvmbStNri6GztRL8dHCaywtTFwN3grDVln3Ee3h2eQ+MhYBhH1u4ZleJ1joQK/+pZ2z6AuQDBeivwGzxkob3KkjsdE0U+023LdVJNie7IhlifNgAofpCQINeJK++h+xaGUYo881tuJnnVD5BbodhVq20IprL0AFjSpliaBWN8dHb4WyROpABjC0piSMWir8OzyhxgG6L7DBtkJUMwwoEUkNNw=="
+  "signature": "Wmc/jNK3wwG5XSHPgyfsKaV8Q/mgekdziNEQCzF3zMAnQPtDxICTsoH0LaJBfAlr43xvO1FKAEjtvX39S4GKlFcO9iSIMvXXaY+0HAD54C0OzpL8d/R68bolceZdKunGWk8Gb8no4oBzrzNLk3m4KUb0r0282/1FoKcf/eAs3S+CJ3TRnEMvPsfQOq9BpSWWW5V/QowSFuxSubOZ4ZT1eHupZwb/v+bqR2JvlLSGs2855GOHzJbfaLHTdmvrPF8KAtqcyufNlifAXTffVZt6v6ImrrC/8x1sw/+/v80sLCVhUwwdemJMHITNyMkB+6gldEwKbDTAHSMx3QIIJhWkCw=="
 }
