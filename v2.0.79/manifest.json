@@ -1,15 +1,21 @@
 {
-  "channel": "stable",
-  "expires_at": 1800455867.0,
-  "external_files": [],
-  "force_update": false,
-  "generated_at": 1797863867.0,
-  "key_id": "prod-2026",
+  "schema": 2,
+  "version": "2.0.79",
   "min_engine": "4.8",
-  "notes": "v2.0.75 热更：实装怪物真实分流攻击英雄（战士英雄42%/法道24%承伤与受击飘字）；实装魔血石权威自动回血回蓝（大65/42、中36/24、小18/12 每1.5秒）；魔血石降价至小5/中12/大25元宝（金币5k/12k/25k）；合击搜敌扩至12格并补齐无目标/未就绪屏幕Toast提示",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.79 热更：全员名字默认纯白(仅PK黄名/红名/灰名及行会战攻沙变色)，修复旧APK兜底黄名；修复移动端头像卡/英雄卡/聊天抽屉双触发点不开；移动端单窗口互斥切换不再叠放；世界频道过滤系统提示；BOSS雷达空态提示；修复缺地图每帧刷屏重试与双倍⚠提示；修复建角遇重连被踢回选角",
+  "generated_at": 1797874315,
+  "expires_at": 1800466315,
+  "platform": "all",
   "packs": [
     {
-      "file": "patch_2.0.75.pck",
+      "id": "patch_2.0.79",
+      "file": "patch_2.0.79.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.79/patch_2.0.79.pck",
+      "sha256": "7c3e497316fd6f00e26bdf110a37dfe7fa124a07b1158ead7a1935672508e2fe",
+      "size": 1602332,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +50,11 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.75",
-      "platform": "all",
-      "required": true,
-      "sha256": "83e841cab8038d035963e503c72fc4fdbc165bdbd9cf28f77306c6f744d617b2",
-      "size": 1592604.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@777d6d5/v2.0.75/patch_2.0.75.pck"
+      "required": true
     }
   ],
-  "platform": "all",
-  "schema": 2.0,
-  "sig_alg": "RSA-SHA256",
-  "signature": "FHnuJIAqak885Xm9gLrxGY5tYwE87MlVXSqY5Dz4hfEbb6LU+O0Zfzg6SM8p80KiSsUlx/OcGnWCjkLpPrFBTWX9yPRh7ORBR/3uwqtOl8Xt5Gyetj2a/HkTP2qDFiWg6qriOhjWcekr88dcm1W9lhclX7LcC/9AYpd9RQk2ZaE42+8gwNXQc5P19r6eeayaMhE3EDS9Gm+eJcXit2wUzMkFbmbVY8OGxKgQCy332+4gZt/bWj+VJ2wkN5f0y7A7w+7cwHLPs2iEuSN6+D05Y/kLB7mvvsC4K1ZysO2HDB9T+wfpv8zujBEv/DPsFX4rYauIHml+q3nXeHkFcJZ36g==",
-  "version": "2.0.75"
+  "external_files": [],
+  "sig_alg": "unsigned",
+  "key_id": "",
+  "signature": ""
 }
