@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.39",
+  "version": "2.0.40",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.39: 移动端红药/蓝药按钮自动放入背包药瓶图标与真实总量，用完自动切换",
-  "generated_at": 1797827087,
-  "expires_at": 1800419087,
+  "notes": "v2.0.40: 修复热更横幅超宽遮挡；升级三大页签江湖排行榜(玩家6榜/英雄6榜/江湖榜+查看玩家与英雄装备)；任务面板新增1-45级推荐地图",
+  "generated_at": 1797827670,
+  "expires_at": 1800419670,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.39",
-      "file": "patch_2.0.39.pck",
+      "id": "patch_2.0.40",
+      "file": "patch_2.0.40.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@9279ca1/v2.0.39/patch_2.0.39.pck",
-      "sha256": "cb18e5f00b53adde3bc94837e7be61a1962129c27649b333e8d94b0cce2501d2",
-      "size": 1363572,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.40/v2.0.40/patch_2.0.40.pck",
+      "sha256": "b76feae4913df64bdc95c64ef35a79f79f6a6d87303a6003e9cfc943ea820dd4",
+      "size": 1399476,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "fjmZs/o6ulUd2dIQWmR+Me1XSZUVBcibieIiu0XD4argvOLsqVWcFHT3qYlxJalLz/Fm9y1w8Doo4iHmDiUJ8bcmXHSBG+6iINm/9R/2KPIntej3Fn+Uy5QJVFvUKsBqa2M/HzMScxzd0QwkAcTpC2k7W/A3LwihDU/gvjdPJJnM66pb1jMANIcjNKl8ppGVbsil21WmGhoBBzCzXXowaI4pDbrLPDJrIM8qWoGfncpnBMEStg8MDO0vmN1IEk67Uc1lXTKB19QYCgaGBwb+lgw9t9Ek+i8O2OXGYh/9V2EZtpVTUsOj71TgL3RO0SKTWEDIZtOQ1jDAiINXalY2IA=="
+  "signature": "ivEZFClaLcquk7PXUMfzvIXts4AOCyno1RbAOjEF0n2pZvpnFFwmCVdHkeRf1aCTPL1WKCPd69UA2NjpG3TN9r3kzdENoHDqPfx1zKUkfQ6oIRmmCuLuaqM1x8oQJ80XVodXRg+R5aq26STeoeTDaAvwL+RdoJvR4qdj9glM35Lc+FtVhCHsY1Mn+90y1+roT5Lvf2rz+0dnHg+VgoczAXAPgvGFKGV3mQys2ctfMJ0F514ZGgWRH44M28Do4/Lr+fCjWpc3T4nPZy3nz27OVTB+nr6WHQtC9VCNSFdIVO/PsePyl6BTCnvYiVeJ8QrZP9kWSobwoLR6wcDqes49qA=="
 }
