@@ -1,15 +1,21 @@
 {
-  "channel": "stable",
-  "expires_at": 1800453462.0,
-  "external_files": [],
-  "force_update": false,
-  "generated_at": 1797861462.0,
-  "key_id": "prod-2026",
+  "schema": 2,
+  "version": "2.0.78",
   "min_engine": "4.8",
-  "notes": "v2.0.74 热更：修复手机端右上角小地图标题撑宽导致「大地图」按钮与地图被裁切无法点击；修复服务端存档清洗丢失任务已领取状态 quest_claimed 及土城试炼 4/5 进度未同步 total_kills 问题",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.78 热更：修复旧版APK进入游戏时GameHUD._build_ui缺失get_hero_combo_cd_left导致的SCRIPT ERROR(保护后续更新/回收/换装/水印面板)；修复Android手机聊天与认证日志【】变方块乱码(U+3011)；修复移动端普攻/技能圆环按钮文字偏移；隐藏客户端聊天及区服抽屉默认明文地址；缺资源包时给出明确导入提示",
+  "generated_at": 1797873628,
+  "expires_at": 1800465628,
+  "platform": "all",
   "packs": [
     {
-      "file": "patch_2.0.74.pck",
+      "id": "patch_2.0.78",
+      "file": "patch_2.0.78.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.78/patch_2.0.78.pck",
+      "sha256": "51a8efd1ee8c1e5248965574885876b4a2e59eb62e0c586a69eac8e2bba1c90a",
+      "size": 1601276,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +50,11 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.74",
-      "platform": "all",
-      "required": true,
-      "sha256": "08078c3b7c9e7677d59a0472e7e58d7f0eeb9d82261e19966bea7bd6ff4ba0b7",
-      "size": 1589852.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0c8d38c/v2.0.74/patch_2.0.74.pck"
+      "required": true
     }
   ],
-  "platform": "all",
-  "schema": 2.0,
-  "sig_alg": "RSA-SHA256",
-  "signature": "Qce2P/AT8x9optn1CuW8NJEG+a6lfmneUKhMXdX8gDlx4mNFdcj73xD6pStJNz0nYa2711s3xIVOvmCOOFs9FH1IjYiC+ipEIyl1eOX/EGxwk0Hr4IlprFx0dA9C79svadMf1IuOwVGmUnBYBL4G8smoRuIl5jIHL8SWJhV0KDi2xai6qpXvxqZTxwTpCYd0DzTCxlTRKe3Z4YO7pW7z1yQ8G0EcMEYP0KFPIC3CPBf0kUbq85njxubwqP9Xc6kHt5C2CMNw7bzv6fSoGAQUSXY7W8OL6HHIBat8E5ez1+UBsDvi8Fb3YMiEG3FOWEUkWHVVup4LHds6SXa9jR6/1Q==",
-  "version": "2.0.74"
+  "external_files": [],
+  "sig_alg": "unsigned",
+  "key_id": "",
+  "signature": ""
 }
