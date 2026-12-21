@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.41",
+  "version": "2.0.42",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.41: 装备详情半透明并外置停靠不遮挡纸娃娃；合并角色双标题栏并将13格装备栏满宽放大至48x48",
-  "generated_at": 1797828072,
-  "expires_at": 1800420072,
+  "notes": "v2.0.42: 经典刷怪节奏(野外55s/Boss180s/新手村18s)+挂机自动跑图巡逻+全新升级金光光环特效(告别火龙火柱)",
+  "generated_at": 1797828261,
+  "expires_at": 1800420261,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.41",
-      "file": "patch_2.0.41.pck",
+      "id": "patch_2.0.42",
+      "file": "patch_2.0.42.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@fec4113/v2.0.41/patch_2.0.41.pck",
-      "sha256": "966c99542154cfdfaeee24e3766869c5fe9ecb094a2b003d668db302445c6305",
-      "size": 1408500,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.42/v2.0.42/patch_2.0.42.pck",
+      "sha256": "58effeb933ee73ab37ce2c0fd49b80d3248a2a7415d9670162cf3e5208c55b00",
+      "size": 1411956,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -48,5 +48,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "VPKqYXzT6iMrTm9LpkIle8bKAYp6gtzqW1XZEX/eLQO9l0VavvOjtBB+tDmaggNSR7oRqCYpcdLp2RWLVBC9qH65tgLT7cKQKge+kGLNJz4fHTWmCYqSraO6soAhRrXCsMAZQQGvuK4tjIbWCWBw9qhckxl8vaKEJtXQskBf/FqJZv2HWxh0/oy5/E8E77ELA4qnuVqDY3RmahAIvtYpHwNPQBMHefFkW8d9l73fNOYBXIrThWnuJ+sy0COiOePV+4DxTfdozZVRjeJ384/jEJRyETilCySlY7dDC9jFkNl1tpcz0tkJ3D6XZmEUpZPJDa49VnQRN0t8AqEO5ysrtA=="
+  "signature": "LFfT72btffibDQuPNnblGk471mjx5NEVe8A7exUrJMPiUmrATLfb66/gpi9i6+um4d22WZzyDZyVHELmxqLs6/TURMCzSgwSt4C5aJNqLEsYjGnUBJDPUpbB3qACu+JqXaKPGDkKQd70IjKC6wrhYl+1SiiUlDfT0aMmfg++oB+SFtfH0OStivxqVx3LJ2azbpdYBldAowCDsxQ/tOfS/B9rG091sQb9NhXSfpuBC0Q/8jn2UmBagFDXlnIz3drJnw+M8833bKO+3sGrJkMRFIbS5ruT+5A3g6maGZtF2GglkJemYRehfYTfHrri0orL0lBIZB0OKqwDDoA4bpg0UQ=="
 }
