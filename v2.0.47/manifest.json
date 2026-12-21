@@ -1,0 +1,52 @@
+{
+  "schema": 2,
+  "version": "2.0.47",
+  "min_engine": "4.8",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.47: 修复挂机寻路中途遇怪不打、非得到目的地才打怪的问题（中途14格内顺路接敌+远追遇近怪自动切目标+隔墙绕远不误拐+打完续行原目的地）",
+  "generated_at": 1797835688,
+  "expires_at": 1800427688,
+  "platform": "all",
+  "packs": [
+    {
+      "id": "patch_2.0.47",
+      "file": "patch_2.0.47.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.47/v2.0.47/patch_2.0.47.pck",
+      "sha256": "e18e503e462dac59def13cd36401fdbf07e2a9aa826b6cf6b3d75243d99e9047",
+      "size": 1479700,
+      "files": [
+        "scripts/autoload/GameData.gd",
+        "scripts/autoload/PlayerState.gd",
+        "scripts/autoload/SoundManager.gd",
+        "scripts/autoload/UpdateManager.gd",
+        "scripts/autoload/VirtualSociety.gd",
+        "scripts/core/WilRuntime.gd",
+        "scripts/mcp/McpBridge.gd",
+        "scripts/net/NetClient.gd",
+        "scripts/net/NetProtocol.gd",
+        "scripts/ui/GameHUD.gd",
+        "scripts/ui/ItemTooltip.gd",
+        "scripts/ui/MirCharacterPaperdoll.gd",
+        "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/TitleScreen.gd",
+        "scripts/ui/TouchControls.gd",
+        "scripts/world/FakePlayerActor.gd",
+        "scripts/world/MirActor.gd",
+        "scripts/world/MirMapRenderer.gd",
+        "scripts/world/MonsterActor.gd",
+        "scripts/world/NpcActor.gd",
+        "scripts/world/PlayerController.gd",
+        "scripts/world/RemotePlayerActor.gd",
+        "scripts/world/SpellEffect.gd",
+        "scripts/world/WorldManager.gd"
+      ],
+      "required": true
+    }
+  ],
+  "external_files": [],
+  "sig_alg": "RSA-SHA256",
+  "key_id": "prod-2026",
+  "signature": "N74IzcJMY6WZyUW6GJDhu9hxG1lggpwJ4j04lfxOaVKgj8Umkpsmtf4EsNf0HAsSB5Cnzgk6DZOjpTXecP9+loYy6zK08kNK9LzU6zT024fmi26pv/hed/G/ELbkCQvmbStNri6GztRL8dHCaywtTFwN3grDVln3Ee3h2eQ+MhYBhH1u4ZleJ1joQK/+pZ2z6AuQDBeivwGzxkob3KkjsdE0U+023LdVJNie7IhlifNgAofpCQINeJK++h+xaGUYo881tuJnnVD5BbodhVq20IprL0AFjSpliaBWN8dHb4WyROpABjC0piSMWir8OzyhxgG6L7DBtkJUMwwoEUkNNw=="
+}
