@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.80",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800467197.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797875197.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.80 热更：重构合击系统彻底兼容旧版APK(触发/怒气/CD/回执全由WorldManager直管，解决点合击无反应与怒气卡死0%)；升级移动端合击按钮为经典火焰徽章+外置无裁切金环进度条；修复合击序列帧特效因预算节流导致的掉帧/错位/闪烁(预热全帧+高优先级解码)；修复怪物渲染缺失has_frame_meta导致的2195次SCRIPT ERROR刷屏；修复英雄血条点击热区",
-  "generated_at": 1797875197,
-  "expires_at": 1800467197,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.80",
       "file": "patch_2.0.80.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.80/patch_2.0.80.pck",
-      "sha256": "9d7d84270a6d375ee12161fbcbc0c418d68e4f0a377aaf4065b2a7d2e21da283",
-      "size": 1612572,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.80",
+      "platform": "all",
+      "required": true,
+      "sha256": "9d7d84270a6d375ee12161fbcbc0c418d68e4f0a377aaf4065b2a7d2e21da283",
+      "size": 1612572.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@ecb7787/v2.0.80/patch_2.0.80.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "WDW0nBcqOBs9JqFYjCq8us/6Mjuoqv+0VMPPehCjkgJVgCszIdfR087AZNOOYjk8Sn1hcyz+13VEbOLdrwzBREMLDst1XboxUJCnVFncJrUElDC1oR2ezR/AbvFB7sulhWvjGKeR+mAo/SO1nMZ2RVJp/ZnEtv2ycRd+vRPS3A1o+FSlnhfkkt1zvF/bZlzb7AKyPRiRh2+rqfGbe9v/WTthUolhjgZ4W5Qs/JuXhbcFesUicZ9o/na18yFhFf/KPDdbr64brnn2TmN2JW6nZDjidp+40WpolHgNKPJsqRowlN9hnpSnUD+rlt9bGZEMsfeH2Vj4OYnDwssullZ1HQ==",
+  "version": "2.0.80"
 }
