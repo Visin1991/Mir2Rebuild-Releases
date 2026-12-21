@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.79",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800466315.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797874315.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.79 热更：全员名字默认纯白(仅PK黄名/红名/灰名及行会战攻沙变色)，修复旧APK兜底黄名；修复移动端头像卡/英雄卡/聊天抽屉双触发点不开；移动端单窗口互斥切换不再叠放；世界频道过滤系统提示；BOSS雷达空态提示；修复缺地图每帧刷屏重试与双倍⚠提示；修复建角遇重连被踢回选角",
-  "generated_at": 1797874315,
-  "expires_at": 1800466315,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.79",
       "file": "patch_2.0.79.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.79/patch_2.0.79.pck",
-      "sha256": "7c3e497316fd6f00e26bdf110a37dfe7fa124a07b1158ead7a1935672508e2fe",
-      "size": 1602332,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.79",
+      "platform": "all",
+      "required": true,
+      "sha256": "7c3e497316fd6f00e26bdf110a37dfe7fa124a07b1158ead7a1935672508e2fe",
+      "size": 1602332.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@6195e24/v2.0.79/patch_2.0.79.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "erG+mI4w86TGgRCAL/rnQPZfih3orSLY+OL4H1nmtUeUitmDmmCw9Ru3f4aZLeVTES937AhzpL0J0QIyt7mWsYLZueF5dhYhuEueNZcljnwGtun0m7lJXY7gTC38hugtiHOTLD2OfvMFwaEbomZwAsicHpi7X0Vgiy5cYo4InoT/3a21LgxJyl8ZRzDxYBS5gIzyvKTkaVrP/6OsDMivTmMFCZS8Y9AvP3kaceXdvpWV6Qda1nAml5y4X3H8WHwoci64qiyLioxds3EoaFuQmkLwv8bd3iPBAQlNz+ekcL6GjQ7U7kANguJqRXS9KqlbC6nVf/hANol82D4ZypSXtg==",
+  "version": "2.0.79"
 }
