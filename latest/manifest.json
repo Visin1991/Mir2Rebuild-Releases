@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.32",
+  "version": "2.0.33",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.32: 新手等级推荐与服务器实时人数分流，挂机时自动传送分流告别土城拥挤",
-  "generated_at": 1797815635,
-  "expires_at": 1800407635,
+  "notes": "v2.0.33: 修复随机传送石/盟重传送石不可用(重登自动补发永久石)，11图秒级均摊分流",
+  "generated_at": 1797816343,
+  "expires_at": 1800408343,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.32",
-      "file": "patch_2.0.32.pck",
+      "id": "patch_2.0.33",
+      "file": "patch_2.0.33.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.32/v2.0.32/patch_2.0.32.pck",
-      "sha256": "a5266f61311465c68d68ff0aeab2d9816987e992040cd7b3559404bf29805229",
-      "size": 1305828,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.33/v2.0.33/patch_2.0.33.pck",
+      "sha256": "c5b834a6dcfbe3089340aa3af7ad7b12c8fef3de394f4534bcc2f55ad7347dfb",
+      "size": 1306340,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -47,5 +47,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "iUnpPBaO2DeitSYq+nJkVNp+wsH9ZMiba7boSs9hSJ3Y0NTsX/cvv+i1YoaqrAg9jZs6/K0ssD2Q3VdN2hzUUeZaNXQl4WwyYXhB90mrRiDBc8jnRgd3+xtfzaydhNaiJgM7Tlb1/oK1Tb5Y5VhlOOkE0FMtvVCWg8vLofp77DwhZvaU9miosH4ggkDclTXRQ4GnJyicxsW5/IZR0VCqHQDzYdfGMo6Ig8J7XtL0Dg3globz5ZqdKPBO1aBUUcZtb05Jp03ZZpPQ1LL5K+ISSImGrA2jC7SARvdRyOXm/EtWhZqQnr2YeSO90JiXGm52sHIHle6XFl7N3Me6i0uxxg=="
+  "signature": "CvnpErTLBku0fXTDmqPrNto1mL63WpDgdUqxkFZkRagHdZ0iCtb5hiICKTL5A4VBcudAPSa9a921xIWOgN4sV9jyo+Ni1ov7DziezJvkMpOvJ0Jsq3JuJDdDZdlsujZnV9OqNfG14M5II8PKHgd9AHCP4TmCv3MC+bYR54LcnvOjPdLqmXr5mZ4dguHXkbgu3PHDjJPOv/F9sJUvRLruwfLHbeQwDgMLLWi5UoCghyac8vfr3IuWSnGO0VaXIvT8mrVHoPshoiT6dA8xq03O8myFvsY5+qxRaVZZQvkziEWd6xqE8tXw/sjgKYrkAPjx2sh+0BpLfrNcqvj4FZcCuw=="
 }
