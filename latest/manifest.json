@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "version": "2.0.36",
+  "version": "2.0.37",
   "min_engine": "4.8",
   "channel": "stable",
   "force_update": false,
-  "notes": "v2.0.36: 补齐权威服怪物近战攻击与受击动作（转向挥击、音效、红字受击、闪红/硬直），共享冷却防双倍扣血",
-  "generated_at": 1797819490,
-  "expires_at": 1800411490,
+  "notes": "v2.0.37: 主号退装优于英雄时5秒倒计时弹窗移交 + 12套套装保护 + 独立「自动换装策略」面板",
+  "generated_at": 1797820568,
+  "expires_at": 1800412568,
   "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.36",
-      "file": "patch_2.0.36.pck",
+      "id": "patch_2.0.37",
+      "file": "patch_2.0.37.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@31a805e/v2.0.36/patch_2.0.36.pck",
-      "sha256": "96a43826b6a481ed7f7ede464f9cd255e31443a96ecdaf1c055170df3a7f8a54",
-      "size": 1311012,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.37/v2.0.37/patch_2.0.37.pck",
+      "sha256": "4bf11df7fe89c6b2853dcda0f0297f20ca1614bfcba74ecde400b4f41ffb45e2",
+      "size": 1335140,
       "files": [
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
@@ -47,5 +47,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "Va0V/oTNyPxwwEnVvULCHt31KjanOH7ZNRuF+m4rW8SAdI5NGwBwB2XxvEOYqsCxcwoGz7sMSPGgm4DDJ9gz7isp+UgJKdiiPwtteqp2emq94pVFmucOGmdMgqhvJ84KrnkgsW+QQe5dbbQR+hewmBpecW4iqXDfeC9Vk9Dt4Uj2i+cCW12cjk177hsqZyad4FN5ry99s/LIYP0cI5UPZPZwjrgYszqmDNBcGPe5TCxurUQlvyBkFA2MTFXUPOh/f4WfazhZPHu4wr7Ii66Cpu35gZvfP0iWxYTS2S1lJumsBGQc4BLjwR2czvW7g5Eh0n/MhEN6Pq9srQ/qdSXghw=="
+  "signature": "bhv3x7gMGAN1Tpcn9ETrXqnWicYvqxbJkdhGmC2F2EdPWxNaHRja+1tirLwQLIj6bm97+PUcQtJoi/KsGysnUOkYta5YKKCNkA9R2OQsJQKSALlqv+MAN4Juwnf5oqxZq0erB3fvdBXvU6s/ZTv+eeZdJ7p0A7gwf4NDDaq2PY7hxxvascoMx5nlFmMoDF55YSvL7ec/dIugDoabcdlmrDwbUjxEQ7NF9OHSqKWoQYEnbTgY9riuuikNQaAoxqTxwFefU5ns7wFQejZa5WhxU7pgGdR6YDPkP3nkwxlixjX9N76yRuDIepkjjJ41W21RrRFB8Ctb7aRXHGaTQnVWow=="
 }
