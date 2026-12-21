@@ -13,7 +13,7 @@
       "id": "patch_2.0.36",
       "file": "patch_2.0.36.pck",
       "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.36/v2.0.36/patch_2.0.36.pck",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@31a805e/v2.0.36/patch_2.0.36.pck",
       "sha256": "96a43826b6a481ed7f7ede464f9cd255e31443a96ecdaf1c055170df3a7f8a54",
       "size": 1311012,
       "files": [
@@ -47,5 +47,5 @@
   "external_files": [],
   "sig_alg": "RSA-SHA256",
   "key_id": "prod-2026",
-  "signature": "DeP8MD2lXcjTNiCdWJPAxK8Zybpa4dxL0gQ5ts4mZ6wDsyzfKJWHrA0BbnNUa2ZntEpdfknYvNglly956Vo/xFlFd/dwP9LikWKTIMRfLtRJFIzcVjQ/vxE04igabwMMTZWUCx4xs4PeXGwzlgmFUw1dz5nD12ED60hpBvhIlYqXGM2DJEXcr+uZmgwM3Ig/I2oxmzOmdxkkz9U/ahXLtVTRIBplD/W+9Tc92kMyc7oH8qha33xe4vV7gD3lHV5fsiH1NJWmXY5avJg9/23xIDv7I16Sfma3DLsq5lfGvdf4yOotIbS9NL+BbGi9D/eO2W8aIiwK7Du4VyoFd2HDEw=="
+  "signature": "hVzB+ThCIAqN2mElie3E7bo6CWgJxFQXHR2NeOQ7SH3KymH1RaPpFVAZbmex46Eojc4sOdDGrVOU9l3bD38+PMK1QiFvQha+EbxVJ83VRLH3kZCSJzHOi8lpXCVzM+s51A9WYtm96TcLtlbintdzgXuY4XblYWVSFdJcUSn5kCD6jDbiMaea1+6JWJJSQg45R/PyhWv1/bxC2mDn6tKEFi+NpWLVoHWFXjyI4ZQSSTi5mJJuoD8OChRFkFll11YBkU68HeVlIoWwuPQNsX24hWuRG9tXaOQ9fW5+1VVutrliqcq8XJP/XhdlLgmQ6wD5ujb0Xp7TLPkw84pOpQXN8w=="
 }
