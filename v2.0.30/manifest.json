@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "version": "2.0.30",
+  "min_engine": "4.8",
+  "channel": "stable",
+  "force_update": false,
+  "notes": "v2.0.30: 修复旧版APK底座热更兼容(get_ground_loot_hide_max_tier等)，根治角色/怪物/掉落/建筑隐身并附双通道优先解码",
+  "generated_at": 1797813059,
+  "expires_at": 1800405059,
+  "platform": "all",
+  "packs": [
+    {
+      "id": "patch_2.0.30",
+      "file": "patch_2.0.30.pck",
+      "platform": "all",
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@v2.0.30/v2.0.30/patch_2.0.30.pck",
+      "sha256": "c220405e20e7637add16fdde25d411be68e7f0c0162e971237cc09553398db61",
+      "size": 1289604,
+      "files": [
+        "scripts/autoload/GameData.gd",
+        "scripts/autoload/PlayerState.gd",
+        "scripts/autoload/SoundManager.gd",
+        "scripts/autoload/UpdateManager.gd",
+        "scripts/autoload/VirtualSociety.gd",
+        "scripts/core/WilRuntime.gd",
+        "scripts/mcp/McpBridge.gd",
+        "scripts/net/NetClient.gd",
+        "scripts/net/NetProtocol.gd",
+        "scripts/ui/GameHUD.gd",
+        "scripts/ui/ItemTooltip.gd",
+        "scripts/ui/MirCharacterPaperdoll.gd",
+        "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/TitleScreen.gd",
+        "scripts/world/FakePlayerActor.gd",
+        "scripts/world/MirActor.gd",
+        "scripts/world/MirMapRenderer.gd",
+        "scripts/world/MonsterActor.gd",
+        "scripts/world/NpcActor.gd",
+        "scripts/world/PlayerController.gd",
+        "scripts/world/RemotePlayerActor.gd",
+        "scripts/world/SpellEffect.gd",
+        "scripts/world/WorldManager.gd"
+      ],
+      "required": true
+    }
+  ],
+  "external_files": [],
+  "sig_alg": "RSA-SHA256",
+  "key_id": "prod-2026",
+  "signature": "Pg3KF4CJZqt0UvegxiVwGY8jPYBTFtkOQTCH2cc8GtxNyeKw0ojhikszX5u8CJ8Dlg6KEYuxZJDIt2yKG3Lf6tVKKsC+SyYJaX/6EaLSR6efR32HdlQ8y1SMIdAwBlFHrPF8nO989NUdbRrbAfJRxHoMLwko2zXzwDSn90zf+3lNxyo0a5LO3f+DNEFctQtoDCoLDZMBxnxT1KXDKBblGQeNmRvDQLnNST0iPpoRbrOwZIBmquywpcEm379KpYVxo315NRAAi7V6zeNGQ2Eoh5sHe6cOW28FtR4l2OgoBtgCsJgaSCy2JKo/0iEtt1VxixemrNiORL7oQtybX36sGA=="
+}
