@@ -1,20 +1,23 @@
 {
   "channel": "stable",
-  "expires_at": 1800443792.0,
+  "expires_at": 1800447528.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797851792.0,
+  "generated_at": 1797855528.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.67 热更：主线任务领奖改为服务端权威发奖并云端持久化quest_claimed（彻底修复重启反复可领但领不到的问题）",
+  "notes": "v2.0.68 热更：重构移动端操作轮盘（基本剑术圆框普攻、去白边圆形技能槽、青铜星纹空槽、合击0-100%径向怒气环及全套自定义图标）+ 修复合击怒气同步与热更脚本刷新",
   "packs": [
     {
-      "file": "patch_2.0.67.pck",
+      "file": "patch_2.0.68.pck",
       "files": [
+        "project.godot",
+        "scenes/TitleScreen.tscn",
         "scripts/autoload/GameData.gd",
         "scripts/autoload/PlayerState.gd",
         "scripts/autoload/SoundManager.gd",
         "scripts/autoload/UpdateManager.gd",
+        "scripts/autoload/UpdateManager.gd.uid",
         "scripts/autoload/VirtualSociety.gd",
         "scripts/core/WilRuntime.gd",
         "scripts/mcp/McpBridge.gd",
@@ -22,13 +25,17 @@
         "scripts/net/NetProtocol.gd",
         "scripts/ui/GameHUD.gd",
         "scripts/ui/ItemTooltip.gd",
+        "scripts/ui/MirBigMap.gd",
         "scripts/ui/MirCharacterPaperdoll.gd",
         "scripts/ui/MirItemSlot.gd",
+        "scripts/ui/MirWindow.gd",
         "scripts/ui/TitleScreen.gd",
         "scripts/ui/TouchControls.gd",
+        "scripts/ui/TouchControls.gd.uid",
         "scripts/world/FakePlayerActor.gd",
         "scripts/world/MirActor.gd",
         "scripts/world/MirMapRenderer.gd",
+        "scripts/world/MirPathfinder.gd",
         "scripts/world/MonsterActor.gd",
         "scripts/world/NpcActor.gd",
         "scripts/world/PlayerController.gd",
@@ -36,17 +43,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.67",
+      "id": "patch_2.0.68",
       "platform": "all",
       "required": true,
-      "sha256": "814b7317871fd63f5bf4b5aa791f482dfce3401be8fd71051d3a3cf31beb4e1b",
-      "size": 1520532.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@33aa227/v2.0.67/patch_2.0.67.pck"
+      "sha256": "fa3161412b1dc1e29297e80b78af49e6fc7543b157ff31f635388e45fef0bed3",
+      "size": 1548552.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@9d40ee9/v2.0.68/patch_2.0.68.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "jaHhGVKKQ8XnYXzuYFwZguQBbs9r5xhbvOPOkmvOEnCh+v6bsRhONRRkGhIjwaRp1cTy3ipm+6M/35Mk+UMltwXUzf+Q4YALdWgFpHw4nvl+dJHLLpWi6wY/TilJatptRwGErJajSl5jyMLYu7yo+3dFwjSY/bAoxm9BSZItKM4JGfZyZXs0En/HHwZLXQoDHmvJPdMCL7inu9zj3sN12NObRetPzxee7PN8cIJPDkHjrzMAAAyd27tOnmaz40B66KEByF9meEoeqQYu1iOr6Jqhv2cYHbQg90pTAU4W5evJI5RZDnj95x88++i4lIBgjNQPKZKc7kGQnhl2ODZHvA==",
-  "version": "2.0.67"
+  "signature": "AG0OyNur8adm64zk+TyOHrcBAjg09NculhGv0gN099QhmBcg07ClG5zKTPx/6sEqi2M5gQh7YQFtLRbv/qIE/MHpOSZJLsSNsJ6XyiQzdTffKCKNQdH6WY1vIPbSqUb5+EJuL2nPNXUxG1lv6izPoYpYuzvY/JUqd3XP/NO7Knsqhq7PAYSyQQzeytUGEFaBrLF8fCHuJsmlol8e4VTu164TG+nrpSVGIM+2OqnTjIAcAP0KEF9PpgyQix1HLowBf7jleNf1CdaUDWxBWdEO8h8Ca3MO0M5uVyNJwtCvOiPrhemcG7qZpIKjxM9z1RQk1U3vVgwytwZvDaxzv+k+HA==",
+  "version": "2.0.68"
 }
