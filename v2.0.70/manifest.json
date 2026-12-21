@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.70",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800449861.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797857861.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.70 热更：沙巴克攻城期间自动开启行会战阵营名色（无帮派看各帮派为绿名、本帮蓝、敌帮橙）；沙巴克AI全面迎战敌对玩家与帮派混战；土城右上角(342,322)新增沙巴克传送员（10000金币直达大门口）",
-  "generated_at": 1797857861,
-  "expires_at": 1800449861,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.70",
       "file": "patch_2.0.70.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.70/patch_2.0.70.pck",
-      "sha256": "74c355394d1d6fe9e54c492a2f7b381eebd85ba02fc5703d335d898682bdfb58",
-      "size": 1553128,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -49,11 +43,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.70",
+      "platform": "all",
+      "required": true,
+      "sha256": "74c355394d1d6fe9e54c492a2f7b381eebd85ba02fc5703d335d898682bdfb58",
+      "size": 1553128.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@a0fb8d4/v2.0.70/patch_2.0.70.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "fO51mLxR9XCIwfEvvSKl5DADFjfwhQv+gUMT1iXt7K48wBtGikGHAryYXxsc0H9MOeio1Qe7r+RAkNJIq+Sk38nThoP2J51QFWvVme6YHRG3JzZWe9dhtUfGXeRP/id5syQIMD8LOd7sIRc5SWt6BFTHV6CizYKETzGq7wG+rIzEgaNt4cJXZN9NT6zVZkeMVgzq2/C7oMa/pylXeHmejsz2JWrZzTi8FejfDsa3Tk3N6EU3t8LREKM3wfTJthZI+nR0sYAKxMs12T8Sulnj+JRNHdaGJzGFCy8qsmdXTbMv2NEZ6dwD0sFjkpYzZScMnnQuD7CzBRTxdhvMwscU3g==",
+  "version": "2.0.70"
 }
