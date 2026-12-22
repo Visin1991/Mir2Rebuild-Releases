@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800495315.0,
+  "expires_at": 1800496198.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797903315.0,
+  "generated_at": 1797904198.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.89 热更：召唤/收英雄按钮移至聊天框左侧防误触并恢复拾取按钮；修复怪物脚下黄色大圈(仅真BOSS/极品怪显示)；修复英雄受击血条闪动提示与回血过快；开放技能权威修炼升级(Lv.1→Lv.3)及合击技等级/修炼度显示",
+  "notes": "v2.0.90 热更：英雄不再频繁被拉回主号(索敌14格/拉回18-20格)；英雄移速/攻速/技能冷却与伤害全面增强(比主号更猛)；英雄血量大幅提升约2.7倍；服务端已同步分裂为四大行会(含苍穹战盟)并支持战时社会关系结盟",
   "packs": [
     {
-      "file": "patch_2.0.89.pck",
+      "file": "patch_2.0.90.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.89",
+      "id": "patch_2.0.90",
       "platform": "all",
       "required": true,
-      "sha256": "8b76219a7cc4caf93eba8f8b3efc0c7289c787d1af6407217cf45a91366df77a",
-      "size": 1635260.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@3c2a4ef/v2.0.89/patch_2.0.89.pck"
+      "sha256": "4ed88d7604ef8bc8735c1ed69d0b94d5390400bae53bd6e063742ba3a6682778",
+      "size": 1636092.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@51493cc/v2.0.90/patch_2.0.90.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "RR8Hu7L/fBVjZF8ZjjLNHdqY2Xgh680gp5egh96X9xjPIVkZa2uyNwR2yYvNbahaPw/r4r3d3iFrdpxXrQlC+rQwBB7MMZdc7KniHenlbggG0cm6OC23GP3x6G6Ivz2qYGBSF1TZh9sI/sdoP9f7szI75qTRJxbo0c8ZN/wBrT2eGPfnF2iimCW7a4MHQZ8Z6QrjdMZtSpuDbklP4yo72fHjdY+tzIwCOrZ/mxmUpdA2i0AvHVN83fbfBKsRnrKqFvIIS/87SwfrMshiCoapzm3JD9LcL1inN1N4TwnWYL4dgTF8IXZ1ztEoSgFoXYBuV5KMk4nhWUWv7cM76EGw/w==",
-  "version": "2.0.89"
+  "signature": "WQY48JiwMOdgIg6K52cB5xY5r+Aq8ZgrJv0axRz0VJBXMIjqI8hq3QGmxHNGpUz38d3Jk0kP5Qt4VoW6qxqbdJJHq/pyb2EkwUfZf9V1sBLefuihbzPpmqckMsN6wCsNZoxoqsQYAsSDY8QuHv6NCBzOKSeimhBRAoyTXyGqPqEkIBMbH5DHGv8bDfQhOFzb9NOjn3FgQkF+brbSOmn6VlwQ1m9YYNvKN6g+eTNO8/V2N98td10Xh4YOKqTbu2w0511LDkpmr1WHz/oMm9KSPc4LorSxmIV1U6OEPKSs5mP89MWxxa7UW7K2r29uhaGaomHSm5r4GJs67DckzvtF9Q==",
+  "version": "2.0.90"
 }
