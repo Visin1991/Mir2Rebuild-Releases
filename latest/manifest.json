@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800542528.0,
+  "expires_at": 1800545523.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797950528.0,
+  "generated_at": 1797953523.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.22 热更：修复4大战斗体感BUG——英雄挨揍主动护主反击敌对玩家(真实权威伤害)、锁人点攻击/技能持续紧追跟人(不再被摇杆残余打断)、混战全员权威伤害飘字/暴击/受击闪红、扩容AOI防人物突然消失",
+  "notes": "v2.1.23 热更：1)修复英雄左上角血条突然消失/与场景英雄状态不同步，阵亡休整期显示复活倒计时卡片；2)统一合击怒气数据源修复合击进度条不同步，未满100%或冷却中合击按钮制灰；3)合击按钮旁新增锁定切换按钮（深色=锁定主号目标，浅色=智能护主优先打最近伤害主号者）",
   "packs": [
     {
-      "file": "patch_2.1.22.pck",
+      "file": "patch_2.1.23.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -46,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.22",
+      "id": "patch_2.1.23",
       "platform": "all",
       "required": true,
-      "sha256": "9b72d2c2ca20e5bb8181910b897c9f12ac803bbce0dbf8edc4331dd8f01adefc",
-      "size": 1777328.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@e3c62f0/v2.1.22/patch_2.1.22.pck"
+      "sha256": "b04bc122b3824614678de2c696a927c7b44b03e37805442bee62f1c9206b0b81",
+      "size": 1787984.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@1145827/v2.1.23/patch_2.1.23.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "QyE9tw9n/t2W6pjUfQtupk/BkLvSnvAImekb6YqnCwdnerDXnM/leYihVMo6HJeWl3gmqEZY+0wqH1KHobyLf8sWV81B95fx7lWqa3OtKjtWjtSDnn/8E5ey+pJ/83Tc6Nx0jBVKOddkhA7ZJUfJPeOfku6Yj2zBEG+jw2i4K7pG0mHcnQa2HqEjcLxs3VTdMHpjvlOOJYN5w+paZ5gLI9PUsdw56bNL9pqgxdw5mXHzfCkgXdMDNSvJjjRJ4wip16g2vkqxwD+glQ/XJn98ow34P/slyZx1Z2fpNWEC0fV3odRv7kU96bgLg+KCVxAb3APboZK8isGS5VkftGAEcA==",
-  "version": "2.1.22"
+  "signature": "YHgHTGXXYCMsD6sGbpGKWEhNSAntx/GczrRCdavylJTmAG4AJH3bPi5isGBnq0m0yMzU3ZcYQL1rUTa6GKe7HZDUpRea8UvVyWY9QvPrTWiGDFdavzZHoZtIJnk2253mzAdcZ76AI/4SOtlrCttGbN8Msj3zhHwM1yjkyg++ftQdWyakWxe2e9Zj6YIsbdqWFWTKuMxmrC8iUZGKVIC9jVIWTjqDMQU4pRPUjEMWig/v3JZ/1Mf44xc16t8vtiY2s0+fUK3xNDqnWDDQlTTONAV16gI/vxdh9iCMYpX7DoQbMC6myDJMN0D7OBJrYjy4VtJwp8wG7XLo2STCjFsCNA==",
+  "version": "2.1.23"
 }
