@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800524802.0,
+  "expires_at": 1800526166.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797932802.0,
+  "generated_at": 1797934166.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.18 热更：攻敌/打怪新增罗盘式指示器外扩触控翼(中心图标不变)、角色/英雄/背包竖排至任务栏下方并移除拾取、修复连点攻击按钮加快挥刀BUG(含v2.1.17建筑闪烁修复)",
+  "notes": "v2.1.19 热更：混战手感全面升级——技能0.55s输入缓冲不吞按键、摇杆走位不再清锁敌目标、战士/法道技能全面支持打敌对玩家与[F]随从、合击支持混战锁敌与周围敌群爆发",
   "packs": [
     {
-      "file": "patch_2.1.18.pck",
+      "file": "patch_2.1.19.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -20,6 +20,7 @@
         "scripts/autoload/UpdateManager.gd.uid",
         "scripts/autoload/VirtualSociety.gd",
         "scripts/core/WilRuntime.gd",
+        "scripts/mcp/McpActionRegistry.gd",
         "scripts/mcp/McpBridge.gd",
         "scripts/net/NetClient.gd",
         "scripts/net/NetProtocol.gd",
@@ -45,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.18",
+      "id": "patch_2.1.19",
       "platform": "all",
       "required": true,
-      "sha256": "26db447a8edb6a89d3e61d6500d465a892ac7f9d2a93f74a99dfb831d8085f40",
-      "size": 1730872.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@96134d1/v2.1.18/patch_2.1.18.pck"
+      "sha256": "a821d7fc7559c02e10ea94b3983c75cc0be454018c5545d7133801d63d088c5a",
+      "size": 1763440.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@9b72d1e/v2.1.19/patch_2.1.19.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "byflBJlHbtczsRukW22GeseBCNhbSexwqr4eKZakaHmLoLEXQZmzhMmXVLd17RKUYzWIxWnxbHt8gUfYsebYzuIqDuuv0C48vRG27K5/ISle1+358U3McYLmLP5mX4GYsOTlXDPhzJtbh6RfdSFDeVLz6wnLKxErqizN/0nl5EdCIV2FDvFt7XJAJAMtnX5j4B8jjUtxYmZS3e3S0VR20NBcRPxxJZl29d15OXJnX5zIWn03khxJ911rwh+4WnTFLsdRpjood24ejInQ9rkr+ikQOXsyRJaj/xZmyQJJvG1CyV01vmQH2yKmiQgtz0X680QReYSZfB5FIOHv/uQYcg==",
-  "version": "2.1.18"
+  "signature": "G6l6r4Ai7J5wjW3BmsO5C3/xvKP+Hfk155MGKBX3YMzg9gPsE0l2O0m7BSywssAIH9M7ux3uFfeaXXwdMb81UmDbao8TeaOqt0ZmP4L0+TJp13FdbRvDCKo9/XkYGNzQQxzq+/ZZwSLMnAOwalYTzV54idwlNwVMKiP69lI2MY85sXXK9aXlX2MESvXWM+WDE2obLDJijYHlzhYmIgOqDy2ibrn1JzwVUsLBggkToSQENIraPvUZrBrJW+x8A/gTxIyDh15PcPBYfUtx9yx9CcbdnUBy2LFp239h6YqRopab+F/rwdSVGXMNxVjXh7oNSszeQ+FlEzzAH4Q/BU8t6A==",
+  "version": "2.1.19"
 }
