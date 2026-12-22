@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800503060.0,
+  "expires_at": 1800504161.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797911060.0,
+  "generated_at": 1797912161.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.3 热更：彻底根治英雄血条674/2092回退显示（修正HUD兜底公式为1.40x=1478+服务端每2秒为真人推送权威HP/MP/英雄数据）；补齐全部180个[F]服务器AI及英雄查看装备的头盔/项链/手镯/戒指/腰带/靴子/宝石全套真实装备",
+  "notes": "v2.1.4 热更：金币商铺新增魔血石(小1.5万/中4万/大10万)，60位智能AI自动购置佩戴魔血石；修复查看装备标题栏【】豆腐块",
   "packs": [
     {
-      "file": "patch_2.1.3.pck",
+      "file": "patch_2.1.4.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.3",
+      "id": "patch_2.1.4",
       "platform": "all",
       "required": true,
-      "sha256": "6ef77d0c1dee3087fb479c9436ab122eace0b4aa06eeed47359515f99925cd1e",
+      "sha256": "49bf99e30d10a801b953836a37ca42e7cdb77b9b0adc2e51b74f5497d6f1c30f",
       "size": 1657244.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@94abc27/v2.1.3/patch_2.1.3.pck"
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@75875b9/v2.1.4/patch_2.1.4.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "PvmPVAvTFiXbF15In0rXypx4mVZ0pX+KRLkIaS5stdgr9U8n2KNZj/7XW/4FEfyFfVngRybsnSgObN/ZD4VroeDltMYQ6uvE1UUFQJe5CO5ABCyGguNh8NYTVFWHbHhiSKhkPui6v8x95/9o/GC1xkwHnCFF6YAaf3EebmbdoRkiqCOK/291fnxcFPt+PkAgaSgRWRjbwrZxB+PuAKrgulocIJ6ScdCCaEGh33Oq2e6NzrbaS/0fkdbms+R2784KRoOFnNwm9KNh+wqK2mYI6vpndz+9G7Je6ldkopGdIIVh6j4kdAgWOiw26IIUgSN/0/07J/OrawJFCmJ0g55Xug==",
-  "version": "2.1.3"
+  "signature": "b+MZnsOZ+EHu+FW1+beRzHWUlgW/Oyk5uTLdMoRz5hWofD//Y634RNp+Se0SOaGYf11rRbOIp0bO/80HS0dhllokHmzLoVji/W/ACKaxeCTMuhPTQbXqMfI436FSFF7ozd31n1Q43/LYD+fpz2l0ZUGQ/arYjgoWMOUoTlc6kKXh91hVAwoFsMSUF4g7EesPlOiE82R3W34aWE2mfdaJAJtmhnHv0SPIzYo3y8qmHNkA4loAoCI6Jhxiz2QROZOSw5DmhP40QpXMwzEOGbwC7CdB6CwvfvtADlnfWLHuSAOmXd/fXG9JXkB5dNMLJpLzBNh0ZWqVIm3X8wc9agDa+Q==",
+  "version": "2.1.4"
 }
