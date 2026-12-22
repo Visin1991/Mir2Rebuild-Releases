@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800497459.0,
+  "expires_at": 1800497736.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797905459.0,
+  "generated_at": 1797905736.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.94 热更：怒斩/龙牙/霸者之刃/裁决/骨玉/龙纹及圣战/法神/天尊全套与重装全部加入双端硬保护白名单，严禁自动回收",
+  "notes": "v2.0.95 热更：英雄基础攻击速度适度下调（战士0.54~0.66s/法师0.58~0.72s/道士0.60~0.74s），配合服务端全面下线藏宝图并清理背包藏宝图",
   "packs": [
     {
-      "file": "patch_2.0.94.pck",
+      "file": "patch_2.0.95.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.94",
+      "id": "patch_2.0.95",
       "platform": "all",
       "required": true,
-      "sha256": "09e860855800cae30694d35ab8db810c93f5816e260eb80c40ead39588baba92",
+      "sha256": "8f14310d1111c37863fc7617df76b4398d6105dfdac70a862c15ae21a3bda43e",
       "size": 1636572.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@8d7ac46/v2.0.94/patch_2.0.94.pck"
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@5889cae/v2.0.95/patch_2.0.95.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "FpzuShFwHKOWnDl5fUfypNONiekRmoEtaNXyuOTCRscr1AeNMSUwF/oS+qyxvlYIFg8Kht0+EYhGN/YR0/4O2m2ZCLntJvROpHmnJ4D1GP8hLetUC7KO55S0tW3dqYECTplQvoxScNSlwoy7kWk9SpWsUSEMD0u8o1UQ/AofzzkOlzcCu8vQe+Ss8DZ6rLh09FOXt8IcXzmxdfBsCxQsT4eLMfqIfQ6YtjR5yqbOmbEmA+xaNT/UBIEFm/EpMboaoveKS+MzhqESdq9NWnNCNHcMj3ZWSPJoFfDmI5EsJkiH8gyEaFd5Y/JLzAewHb99kJPLk3qhxttoNGyFXqlUdQ==",
-  "version": "2.0.94"
+  "signature": "kDttqeSb6+7yQGbqFv8Ief27ZKfYieBYnnhAXosneqhJgd/BVZVW/nk8FFcHbNpecPAaS1Roj3MxmoSnlIihn4c6BEko1Hu1z/gdkNYi29eNXNJTxvHtnL3xMx0MgSrifEabwGryxdzpzreaUgSCpWdoXTN6pMg6Pt945hFgRr7N/pXvomIpAYyA3ifEiVRgRKjeWVVHDpHE6obypVjMUF7mp9kjKJSaTdnlj/OU67KIS3neBOIqkDePQG0V2pqVCB6nzc7bya79dFQVtUN1mQgss0qZr8EUDtnpDrNkyJs/gESRLS9Pez06C6a0cS/0t2rdq0MEAYZcAog97ueRMg==",
+  "version": "2.0.95"
 }
