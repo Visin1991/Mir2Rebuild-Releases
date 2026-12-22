@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.25",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800547940.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797955940.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.25 热更：1)优化英雄锁定按钮样式——未锁定时为清爽半透明空心圆环，锁定后显示深底居中金色大锁；2)包含v2.1.24全部优化(英雄出屏边缘方向箭头+实时红血条+距离、修复锁定敌人后英雄追砍与18格随行距离)",
-  "generated_at": 1797955940,
-  "expires_at": 1800547940,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.25",
       "file": "patch_2.1.25.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.25/patch_2.1.25.pck",
-      "sha256": "b337baa22c26150b2a5d2e0729fa8c6fc4dc3eb46bf4552f86442805ef4ac91d",
-      "size": 1793424,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -52,11 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.25",
+      "platform": "all",
+      "required": true,
+      "sha256": "b337baa22c26150b2a5d2e0729fa8c6fc4dc3eb46bf4552f86442805ef4ac91d",
+      "size": 1793424.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@bb45bba/v2.1.25/patch_2.1.25.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "fe4b1kYGh/SsVYjznWsGxjshs//RjDVxkSAvy/RjjyPUaQo3xbLpeZ5iaHTnvQF78hqntPzj42TFB3niwlmxUx76/Mt25GAYovIVQfZndviS2C/L5mR75OsPssPFNVpofR63m+373c7qJpKuX2Op0OIkWk42jh4kNDeIqauVumYM5HJdknsSa9qBHHuojZ0/Cfbvuq8/envzzrrn2txOs1Ac6lmLu2PteWjgF47gPqzM8I2vrKEs0mKLl+UweAPsz0a3aua6esoLinQZhOWvm8Murh0j7myAsfJTllXCYK3yNpsyXBhbXKHgP/5fT89xP0oyj1324V20OXvCfXvr2w==",
+  "version": "2.1.25"
 }
