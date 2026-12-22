@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800552029.0,
+  "expires_at": 1800552380.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797960029.0,
+  "generated_at": 1797960380.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.27 热更：土城右上角安全区外(346,316)新增【行会战使者】，全员免费直传大型行会战地图(霸者大厅/封魔殿/石墓七层/幻境七层/魔龙沼泽)并随机分配落点；世界BOSS仅在这些大型战场刷新；安全区外严禁重叠走动",
+  "notes": "v2.1.28 热更：将【行会战使者】从被围栏遮挡的(346,316)移至土城右上角安全区外开阔处(344,319)，紧邻沙巴克传送员(342,322)一眼可见！",
   "packs": [
     {
-      "file": "patch_2.1.27.pck",
+      "file": "patch_2.1.28.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -46,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.27",
+      "id": "patch_2.1.28",
       "platform": "all",
       "required": true,
-      "sha256": "02d8cf13c6eb61fbc856c842c2a8225c82c4946826549523643a9177f7e88bf9",
+      "sha256": "cc0e51088b77ea066daafebdff2e49852cc85ca375607fbf94e321fda0af3a26",
       "size": 1803952.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@6713899/v2.1.27/patch_2.1.27.pck"
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@497613d/v2.1.28/patch_2.1.28.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "d2wGPQjmqqDQoogPZJatNnH0XmU+DDrbbY1pWHMz2BMOd53n1QBKKHirHoMUAeZ/6CMgep/lQylYJNK9ALvGPZjNxlJfY+2RPPuD8QCTQz/pMEKjfodq0U+XKMOC2p/SXo+tk6QFNq1hpb0AHE9cmvd2axl4m3d8zckcwDSptKiOR3/6urbnQTLvRr4jLRUSgPEGOeVHmpCEizF0rhctHDzwPjk+7nIW9WLFX/QZV3ELDaFH3UQZGeRuTPlaqgsxiaptAazggdxb+32VJcU1/W65CYh8SUywDYSoiIRdpeP9yXnrNWM2I33m8v5pTHBiuSqkPae75oJmfcLBTa7z6w==",
-  "version": "2.1.27"
+  "signature": "C4IIC8pPErTQVPpVujp8V0eldxoAMH4aDOfYV3sEVbkLk2c+yEZsJVT+7/5YkiVAezTAcbMI//AunqaznAM4RKO17Ej/ZKP49IbR1LzBC28hDj0/r/h17Oi573oARLixK04Ie3nJ1OEU0G5CLD8wtJ00lo5imPt4+JrzymUIyLIq3wD3WM9XZOBcWybzbEfOMS5jue1oJX3KnZ6z5SwbaoOlgCvAKwCyA3ywRCDqAx/2bw16WvkH5X9dkKhnCunuj4jN/ltW7yQ5yE/8r21W8c7e7MwK4llQov0ixMhLypTjND6jIe4rHfrDjsY2NkNa2ON0vxaKv1D2YIGadGQuxA==",
+  "version": "2.1.28"
 }
