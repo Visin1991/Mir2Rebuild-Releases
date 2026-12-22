@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800496795.0,
+  "expires_at": 1800497459.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797904795.0,
+  "generated_at": 1797905459.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.93 热更：战士英雄仅保留普攻CD与移动速度加快，烈火(6.5s)/野蛮(8.5s)及逐日/开天斩CD恢复原版不动",
+  "notes": "v2.0.94 热更：怒斩/龙牙/霸者之刃/裁决/骨玉/龙纹及圣战/法神/天尊全套与重装全部加入双端硬保护白名单，严禁自动回收",
   "packs": [
     {
-      "file": "patch_2.0.93.pck",
+      "file": "patch_2.0.94.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.93",
+      "id": "patch_2.0.94",
       "platform": "all",
       "required": true,
-      "sha256": "7e2504dc5d7b4b3a4b520750ba806649b0d9a133fdebb4da06067d308704e51c",
-      "size": 1635900.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@34738ca/v2.0.93/patch_2.0.93.pck"
+      "sha256": "09e860855800cae30694d35ab8db810c93f5816e260eb80c40ead39588baba92",
+      "size": 1636572.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@8d7ac46/v2.0.94/patch_2.0.94.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "ZuAxXawGWG0gT2SGnuKjqD3lbYwVK7QfeNhhxn93l2wJ5jOifTGvKWk9+HjYss89mAreoxp/o0Pg8jmaWWxMNtlWfB4sr3qf8gn90xEif1lWv6iLlb+nVl/R+/igFAZ84xGXjdCCAUUF6N64zpeSh5Mh/KzV8tEADdimtmqdhn9+hj9HNV7J8eY1eX+pvMlslCbVRy/YGTbrTnbS8KqJaLm/ov46pduy+/rCnFDQH8L5mUh7nsNSpzcEaBViFDXJXcWYCNyzn4nEr8XZ/manv238lM26gZRhROX8c4hr5LiNN6ILm4IPdX8/ubi4l/N2/VtXCpunK+G9oXP8l+c+Yg==",
-  "version": "2.0.93"
+  "signature": "FpzuShFwHKOWnDl5fUfypNONiekRmoEtaNXyuOTCRscr1AeNMSUwF/oS+qyxvlYIFg8Kht0+EYhGN/YR0/4O2m2ZCLntJvROpHmnJ4D1GP8hLetUC7KO55S0tW3dqYECTplQvoxScNSlwoy7kWk9SpWsUSEMD0u8o1UQ/AofzzkOlzcCu8vQe+Ss8DZ6rLh09FOXt8IcXzmxdfBsCxQsT4eLMfqIfQ6YtjR5yqbOmbEmA+xaNT/UBIEFm/EpMboaoveKS+MzhqESdq9NWnNCNHcMj3ZWSPJoFfDmI5EsJkiH8gyEaFd5Y/JLzAewHb99kJPLk3qhxttoNGyFXqlUdQ==",
+  "version": "2.0.94"
 }
