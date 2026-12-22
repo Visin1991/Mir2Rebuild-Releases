@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.98",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800500068.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797908068.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.98 热更：修复英雄界面全角标点豆腐块；合击释放回包即时刷新等级与修炼进度；协同服务端 Wave-56 战时同盟感知",
-  "generated_at": 1797908068,
-  "expires_at": 1800500068,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.98",
       "file": "patch_2.0.98.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.98/patch_2.0.98.pck",
-      "sha256": "5ceae1d6c6ee410c0bf84cee415160efb7624b3ad48359552b365d673b310a1b",
-      "size": 1645948,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.98",
+      "platform": "all",
+      "required": true,
+      "sha256": "5ceae1d6c6ee410c0bf84cee415160efb7624b3ad48359552b365d673b310a1b",
+      "size": 1645948.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@60daad6/v2.0.98/patch_2.0.98.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "AJsCNmNk+P+oYBB8WFYlW9k7X2YBUHFHWXEa0ZcEiZn+iEok72bxGGw8Do2BqQ2foJgQBEA8NyGJg8+7QnaJma1ozCua5Syry7/mYx5d/acGPJ3gB/2T+K8ygrGEElY5FjUxPKLDLU49548hm755c3o9CJ/7xQfuGwGCeJilVmLTdELNgiC08fZDmOqjSZZdSWOabibvsUe72iB15pF8PGFyduRbn07A9g0elkyzP0of3KS3DtyfYgUXrMpoJxkMRsVhtSkclD1/rXCTv5XAAvhGiFtD1TEcxTW+VcjDHiseZmHSI9JZXAkKDnawu6esZsELNUMkmWqRa6u7rL+/4Q==",
+  "version": "2.0.98"
 }
