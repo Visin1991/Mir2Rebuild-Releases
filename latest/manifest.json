@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800501092.0,
+  "expires_at": 1800501885.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797909092.0,
+  "generated_at": 1797909885.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.99 热更：绕过旧底包冻结 autoload 修复英雄血量上限(2092)、合击等级修炼同步与英雄锻造按钮；关闭非「凡尘」账号与全部AI的全局传送按钮和直传",
+  "notes": "v2.1.0 热更：主号与英雄魔血石回血完全对齐(均3秒+20HP/+13MP)；英雄血量上限调整为同等级主号基础血量+40%(40级战1478)；绕过旧底包修复英雄头顶黄血条1:1同步；屏蔽在线客户端本地重复回血/吸血",
   "packs": [
     {
-      "file": "patch_2.0.99.pck",
+      "file": "patch_2.1.0.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.99",
+      "id": "patch_2.1.0",
       "platform": "all",
       "required": true,
-      "sha256": "f67fcc3b8f4f6c7f1531f7fdbef6d52103146702916b398205082886a3018feb",
-      "size": 1651644.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@ffd11ee/v2.0.99/patch_2.0.99.pck"
+      "sha256": "7161654c6b0935382e15928c19ad1694e981caa381106b64c4509d81161123b0",
+      "size": 1654076.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@d6f2605/v2.1.0/patch_2.1.0.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "Brlhjuau9QiNuykftikX2S2nyHxLIJC9hbs8h056dgaLFHV+kLSgVgQ1kdPdnCLxUiCWnX3exFXOXGL2Xyx4ilNtCYeV3UNLmMNhkSiyS7IZz9sB5pl1DcLeuMSWwYfkhdK2Qzq5rFa3FRRY174QAXB1Yx/5GhGXY3a3Kh1A4isVLolRYYRioc0J33943T0VAoG7SfjOxCxALxCHinfHIvZ3Hk2LwpOu0pubOgRCvo2wA2K5oRZiJ1y6riDv2RMNklI7U7M3Z0xYE7qMocgo5rUn13Yr8o1HW5sxC8Wamk0/0Kjjtp8hxQ1tdml6k2ViTnbV1qqiZh6h9XhCCUGAIA==",
-  "version": "2.0.99"
+  "signature": "fW2/1btskpqZHFIoITqR769wy5xZ9ehJgxxYNvTyGzZS813WtC/gXEPKmwoieuBn62XHHUSknBcfIAF14nf6AHgTgJu1gzrTk2A7FE+gEV2Q6gHkcd91FSsWEQXTldydFnpIslebh/kaQAXy7wIidRytelUGhDJncx+NWqdhT0TLD//yOr0lx4i/yHPHQOQ5ycejJW/ojKH00XX9/79j4SG03KHFVUqTra/XE5CULzUa/FZTrc2jnG3BFLfOlFJJuO3Jd3tIKhFQm8zMEeNfls0tuiMv4mjFMa+zCedA/UDwiG4Zxii9RXtpbyITF+oG5PXS+4WCkWy+N8RTM+fKdQ==",
+  "version": "2.1.0"
 }
