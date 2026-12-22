@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800510724.0,
+  "expires_at": 1800510877.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797918724.0,
+  "generated_at": 1797918877.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.8 热更：新增每日定时土城书店世界BOSS（50万~100万血量，四大行会争夺、蓝己/橙敌/绿盟名字颜色实时切换）；主号买药/捡药/解包自动分英雄一半并支持英雄自动喝药",
+  "notes": "v2.1.9 热更：修复自动回收反复弹出「没有符合当前回收设置的可回收物品」提示窗口的BUG（仅手动点击一键回收时提示空结果，后台自动回收静默执行）",
   "packs": [
     {
-      "file": "patch_2.1.8.pck",
+      "file": "patch_2.1.9.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.8",
+      "id": "patch_2.1.9",
       "platform": "all",
       "required": true,
-      "sha256": "6b31c097d67742c46d171830c5d6b6341a0c7719c5bfa77b30ca5f07382a98b0",
-      "size": 1673212.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@ebc9470/v2.1.8/patch_2.1.8.pck"
+      "sha256": "13bf5e5b4af1ad8ab376eca9d8a6b37d08d2d2dc68d3ee5a18c3a9dd0eb17dd0",
+      "size": 1673436.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@064c9ce/v2.1.9/patch_2.1.9.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "NqSx4VPBn051BEVm6/asQOE9mL9Vpq87RvsAJAcYSKK5AMs6LyrN4usifLKCESG8aNXhL5Dtw121wRev7AXARZ+jnfJ4c5yZHdRe3Ow2y/S4p3n24wXG9N8Hfm2nbnkjLdHJF9ex5hAbpsp+BrMCBim3kEgNlVDDJrk9VQIfYhXH3m8aAjOaMMTKiykPjnIFuRd3WPgk43LOkJ9g6teZiiXFDbLItxVunVotfpX8jWR0EJoLIprQIQBPYatiqv0x3fz91Tqx/V8XVP/FO5WrbuszUD3LxowPgeSSgi7w9HBb+BIv6oLxNr+5qB6qPx7WgKvIuQsWHn4PIWMoUmIUWw==",
-  "version": "2.1.8"
+  "signature": "CV9Hh43EI1N+N7w5GSLpM1lZGtg65/wAKPanRAED7tQ9qPkAh9+3FoMM+KzeVaLXhF8MX51hhBhh82OUqc/EH4VdZofD5dveryYU5piaHVmMzFcAr4j8rpzTn8dHnFmRl8c053XUtkgmXO7gayHusr3Fes72jETUOXMHViNhLcm5I1vV1ebX7ZEmqa82ix6qe6kd+ZjgzdS/UhQT/8UUnRyV+KHp/5CLl6v90hvquubmB2ds0PuZijYiEmVNHEP8WN7dn/L+R6PgeuZ5cTHuolYSJMNZGmwO/K/m54iIPLA6Ga5upP5PWBBEDqNdGfny0gTkhcngtyK/intaxzEXkg==",
+  "version": "2.1.9"
 }
