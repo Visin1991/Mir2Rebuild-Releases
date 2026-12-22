@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800521162.0,
+  "expires_at": 1800521483.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797929162.0,
+  "generated_at": 1797929483.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.13 热更：新增传奇经典独立「行会」面板（成员列表/职位/公告/管理/外交/仓库），右上角与桌面快捷栏[G]直达；世界BOSS预警/降临/激战/狂暴触发全服金色跑马灯",
+  "notes": "v2.1.14 热更：修复英雄阵亡时UI未同步退场导致血条卡0后突跳满血的显示bug，同步显示「召英雄(15s)」倒计时",
   "packs": [
     {
-      "file": "patch_2.1.13.pck",
+      "file": "patch_2.1.14.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.13",
+      "id": "patch_2.1.14",
       "platform": "all",
       "required": true,
-      "sha256": "2aec1d61679929c041ef19a42f3614ab13a17f488296930ca916e6a1edc9b6e1",
-      "size": 1702940.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@83ab7c8/v2.1.13/patch_2.1.13.pck"
+      "sha256": "52fe7a6b9c699cc15ca81f99c547ab917159a546aeb6802744cb72be93f8c679",
+      "size": 1703772.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@e72dd92/v2.1.14/patch_2.1.14.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "d3fxQh4N5sMfnNBwhI9cTxR8RxVgJvu//ULBi7UF4wyzEtaMSS818KG4/zoEouBhx76wY3Tc5/Ahpgg2PjzFq/OnCNSnNB3T6Fk2o6+/ZRHjCUODBQlSyPzfsTVMcPwg9kX//xgeVdYZy9t+7uKp3WZZ5VJT/ikuLExkpSNPlP8iwdWPXsqgLx5TqoaUvlkeDOXSIurXh+KTV+fhjO6y2Z3fiM6+egG7AYd7GiYipYYErPV7Jk9gG9A8gx7Sx2CFNAKZ1zIZgazgBEH3ZP2XprgjncKN5lv1d/UjK+BGfd5VmTKza8glAGFGQ8Q9Ws6JbZphrtHncS4f0Ab+9ZHCDw==",
-  "version": "2.1.13"
+  "signature": "EKaPQOw9L+L9k+XAo3AJnPDk/+0Uuwe01cbvrSWCCvj4D10zBapF0S4FCa3ZWkhjy76VpM2m9HTYpfabWqlYSkL1JQy8KmkiF6CcOnzBy+xEjhorCC0e/9fYT3SE5PVIpOv7fpZNtPERlzkruMc1YKznl6J8ikQPgnuk/GnSYkv/PUQRo0XVxcw8qilBD/PSb1ixYe//X/dTrT1wAEr0cH1IedDzzCyqFEOhSDiUQWmx53XWtfLOFej+xJkhWOJne/NdMuBGPsSm55EIJUURWj9xM0X+zBW6cP3sacvlxfv9OBb4rqhH/tN48yFoGAlRixZdRaXENX0jhtmpxmr1zQ==",
+  "version": "2.1.14"
 }
