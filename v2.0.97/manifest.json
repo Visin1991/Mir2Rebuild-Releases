@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.0.97",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800498399.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797906399.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.0.97 热更：新增英雄界面「锻造」子面板（支持权威锻造英雄武器+1~+7）；移除合击技误叠的 Effect:772/802 金色光环火焰球特效",
-  "generated_at": 1797906399,
-  "expires_at": 1800498399,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.0.97",
       "file": "patch_2.0.97.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.0.97/patch_2.0.97.pck",
-      "sha256": "407eff728388566d7033d1f40ec374ac341c36f8fac4af0ee713979a102d2572",
-      "size": 1645532,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.0.97",
+      "platform": "all",
+      "required": true,
+      "sha256": "407eff728388566d7033d1f40ec374ac341c36f8fac4af0ee713979a102d2572",
+      "size": 1645532.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@695ee7f/v2.0.97/patch_2.0.97.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "eQMR6lli3mrWqXSvN5Yqc/NJ2XWXwPZBNcA2bHO+LMgbKPCWGaVGS6pjAuK89ZbzHDhSdST6rrH5tY0nNFrWKDbN+bkVeeF3yglCzPASM/BQdKxXJgG0jA7cDc6RNohRRzqVDgBXc+mx9n8wwh6O8z/QCp/aa2n8by38Y7JkplgU82xvitcjBvGGigDFFVm3KpiMpCkmvl5yJTpB98VCxzfzuTxPXQuqhoz/6NAuQd+mhUMF0JfqVbASSKz5VRk/Mg/b49XZbaN71KgIgu69v901AvCJZ6mDtsfANUrMYXnxToSmtIAo7X16De8765YkduB6ivgQwagFcpWqDM9Mpg==",
+  "version": "2.0.97"
 }
