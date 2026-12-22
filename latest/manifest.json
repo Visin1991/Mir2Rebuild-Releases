@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800500068.0,
+  "expires_at": 1800501092.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797908068.0,
+  "generated_at": 1797909092.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.0.98 热更：修复英雄界面全角标点豆腐块；合击释放回包即时刷新等级与修炼进度；协同服务端 Wave-56 战时同盟感知",
+  "notes": "v2.0.99 热更：绕过旧底包冻结 autoload 修复英雄血量上限(2092)、合击等级修炼同步与英雄锻造按钮；关闭非「凡尘」账号与全部AI的全局传送按钮和直传",
   "packs": [
     {
-      "file": "patch_2.0.98.pck",
+      "file": "patch_2.0.99.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -44,17 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.0.98",
+      "id": "patch_2.0.99",
       "platform": "all",
       "required": true,
-      "sha256": "5ceae1d6c6ee410c0bf84cee415160efb7624b3ad48359552b365d673b310a1b",
-      "size": 1645948.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@60daad6/v2.0.98/patch_2.0.98.pck"
+      "sha256": "f67fcc3b8f4f6c7f1531f7fdbef6d52103146702916b398205082886a3018feb",
+      "size": 1651644.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@ffd11ee/v2.0.99/patch_2.0.99.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "AJsCNmNk+P+oYBB8WFYlW9k7X2YBUHFHWXEa0ZcEiZn+iEok72bxGGw8Do2BqQ2foJgQBEA8NyGJg8+7QnaJma1ozCua5Syry7/mYx5d/acGPJ3gB/2T+K8ygrGEElY5FjUxPKLDLU49548hm755c3o9CJ/7xQfuGwGCeJilVmLTdELNgiC08fZDmOqjSZZdSWOabibvsUe72iB15pF8PGFyduRbn07A9g0elkyzP0of3KS3DtyfYgUXrMpoJxkMRsVhtSkclD1/rXCTv5XAAvhGiFtD1TEcxTW+VcjDHiseZmHSI9JZXAkKDnawu6esZsELNUMkmWqRa6u7rL+/4Q==",
-  "version": "2.0.98"
+  "signature": "Brlhjuau9QiNuykftikX2S2nyHxLIJC9hbs8h056dgaLFHV+kLSgVgQ1kdPdnCLxUiCWnX3exFXOXGL2Xyx4ilNtCYeV3UNLmMNhkSiyS7IZz9sB5pl1DcLeuMSWwYfkhdK2Qzq5rFa3FRRY174QAXB1Yx/5GhGXY3a3Kh1A4isVLolRYYRioc0J33943T0VAoG7SfjOxCxALxCHinfHIvZ3Hk2LwpOu0pubOgRCvo2wA2K5oRZiJ1y6riDv2RMNklI7U7M3Z0xYE7qMocgo5rUn13Yr8o1HW5sxC8Wamk0/0Kjjtp8hxQ1tdml6k2ViTnbV1qqiZh6h9XhCCUGAIA==",
+  "version": "2.0.99"
 }
