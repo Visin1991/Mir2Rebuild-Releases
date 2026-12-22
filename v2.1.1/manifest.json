@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.1",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800502536.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797910536.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.1 热更：传送按钮与直传能力严格绑定账号 xiaov/xiaov2/xiaov3（其他玩家与全部AI彻底隐藏并封禁）；去掉“距离目标过远/切比雪夫”提示改为攻击距离不足自动追击；修复首曝榜查询兼容旧底包",
-  "generated_at": 1797910536,
-  "expires_at": 1800502536,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.1",
       "file": "patch_2.1.1.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.1/patch_2.1.1.pck",
-      "sha256": "c8097c995c2c50407ed7f224fac1469324bdf233c7b5ec091f05efc9a58a89ff",
-      "size": 1656796,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -50,11 +44,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.1",
+      "platform": "all",
+      "required": true,
+      "sha256": "c8097c995c2c50407ed7f224fac1469324bdf233c7b5ec091f05efc9a58a89ff",
+      "size": 1656796.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@9a4bd78/v2.1.1/patch_2.1.1.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "b5OmdIvZQAPAbGqAuUBfpES86mlhE3jl3IrIykDK5il/VIo1WksquewsF/jNDNmloYHrn7p4ZrUNHU7LMJgRXDveiHrKsgkqjkZj+PSZ2NLGT6c2rXqcz8h9Ht819mJDB5BWBomku4/DhzDKcK52S2m7EtShqRkJjFXEa9V0jH1W1OuXeCoMcbtc49h2JUy6Id4SEND7Pdwn/sUhq4CxOVtzlbryHq+sS6MVlNZHy/N1VGJnoUpbNCZZW3HnguoUy7X3h/eGwkUxHB8Fk0+dT5F0gBgK9h6Q4TNh2o7HIDb8gehZZxEmDBEAZJRVIJ8YqInMQ2D2xqQFSlmNWVnnMQ==",
+  "version": "2.1.1"
 }
