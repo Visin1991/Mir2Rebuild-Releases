@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.43",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800608511.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798016511.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.43 热更：修复自动回收/一键回收跳过白板祖玛武器(裁决之杖/骨玉权杖/龙纹剑)，回收后自动进3天双倍赎回列表；极品/+1~+7/屠龙级神兵仍严格保护！",
-  "generated_at": 1798016511,
-  "expires_at": 1800608511,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.43",
       "file": "patch_2.1.43.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.43/patch_2.1.43.pck",
-      "sha256": "a437bcc4a4ed050b579d3a0efe0a2ab7054d81da4d7d382a9c0fa50079f48318",
-      "size": 1855792,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -52,11 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.43",
+      "platform": "all",
+      "required": true,
+      "sha256": "a437bcc4a4ed050b579d3a0efe0a2ab7054d81da4d7d382a9c0fa50079f48318",
+      "size": 1855792.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@2f70057/v2.1.43/patch_2.1.43.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "fNcK8a5UNvxMgaPOmeXuzaJ9bTylv5ESpJt6XXFDUnl5rX7ORgmZrs/qaUJ8NfELT5STNWE2gwfBin/fmjbPObQ2obZkiGc6qdJW5t/T5IjGKFh/15XEF89YxGrh6ZKag3+HWkymmz1C+nesWk7qN3d6t4ZNqgLpsdMx9YP6D1Grz6F4B1LvCRolCldbYW2RBvwZfvJeOguX3kcGbmQwgCNdj1hJeyriXcuMCqR+3zMaXjW6ALLgDcV188NjD22mbUHHSR97nNdkKxCGwvn1+Uvon2QbFc7XbxkJpjqkBiBVLCySjonuBV1wDES/h2YPBDJ3bT8WDYxFpAb1loKJXg==",
+  "version": "2.1.43"
 }
