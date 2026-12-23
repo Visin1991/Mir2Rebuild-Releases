@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800654146.0,
+  "expires_at": 1800654776.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798062146.0,
+  "generated_at": 1798062776.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.58 热更修复（免强退/免重装APK，热更即生效！）：① 修复手机端在线热更后 OB 隐身无敌按钮因旧 APK PlayerState 缺少字段而不显示的 bug，改用全版本兼容 meta 存储并分离桌面/手机显隐，右上角小地图正下方立即出现【隐身无敌】开关；② 修复在线热更后封魔谷(4)仍加载旧 APK world.json 的 8 个【恶魔守卫】NPC问题，在 WorldManager 刷 NPC 时直接过滤清场并同步注入传送小姐【同心小径(姻缘之路)】选项！",
+  "notes": "v2.1.59 紧急热更修复：修复 OB 隐身无敌按钮此前只改本地状态、未发送到服务端的 bug（world.get('net_client') 改为 get_node_or_null('/root/NetClient')）！现在开启后服务端真正生效：全服隐身、绝对无敌、真实穿人穿怪零拉回！",
   "packs": [
     {
-      "file": "patch_2.1.58.pck",
+      "file": "patch_2.1.59.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.58",
+      "id": "patch_2.1.59",
       "platform": "all",
       "required": true,
-      "sha256": "79bbdb480519e7e86fae9d29303f58cd20e54cdb832d948fffad6dec874b5964",
-      "size": 1905348.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@9f49d96/v2.1.58/patch_2.1.58.pck"
+      "sha256": "2d34ddaab0396aea52892f91bd9fe563a2610435f1e1d716f01f7190f576be90",
+      "size": 1905252.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@ae0a5e5/v2.1.59/patch_2.1.59.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "dGRoRVtCIxBMnCrTjepv6AwvIDovCYZ/17ycoyHkV5WTIOdFxJHRl9lMw6As79rNCJHRkg1MziLAxCDIQ9RDSZOCB2/Vu7RhtjaFsLMmGRkuLaL6Ff6h/f8Cl30/c4yLuhEUV/gJ26aXX59ggzrusLxJl/1XqSzTxcvgmWHX/KaYP9lelr3M5R7iuPqu6PIuM++TBF8h1+rmeiby3812V0S6zBtucEOKaS4/gyAIZxghHmU3aFkCkGlA8nm0EAm+Pb1FbYeJEbdWyRjXRw1j3Cj+v7nlOJvsLUXG6F6/KhV4cy36XoflosVO+AfiJ1ijYBzuWR42p8hAdF75ikvzow==",
-  "version": "2.1.58"
+  "signature": "RSntyYJgqzMEkc+bsM9mUAhmZdYhLtUGfy6/W3nni7kWpJmsee8mIeBalzzek9wktI4pL4NvIYs/L8bJutIYXpth3EptuTK0i15KkvV5r/2DvQWJd/H4DL08aQB0SlyXsHHofXmzZioPHZ9QZfYC+ox7cyGbXH65C36DJlKgn0knQtW9M/ITSUFFO8Jj41dvCbaaz1pz5BNTPFUQAIrNu4tHpFXsMnBdCjQbFffgXkrdCYg7EXrOpYxmiu4cKCOS0Ma8+mHq8UwtIcqbgIBuSvRIHjxyNmYpdw26ZjDgdpZI9Q82hsb+Wq56IxCCg61jeW+hafpqktY6jyBWzekkPg==",
+  "version": "2.1.59"
 }
