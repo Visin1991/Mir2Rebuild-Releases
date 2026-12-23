@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.45",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800609842.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798017842.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.45 热更：回调套装4件暴击(圣战系10%→4%/雷霆系12%→6%/战神系15%→8%)；修复英雄PvE伤害与面板漏算装备/强化/套装导致攻击远低于主号；自动换装策略新增装备分配顺序(默认英雄优先，可切主号优先)！",
-  "generated_at": 1798017842,
-  "expires_at": 1800609842,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.45",
       "file": "patch_2.1.45.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.45/patch_2.1.45.pck",
-      "sha256": "874ed72b805d6a57e836d55e04372f55ad138cd99418feca34ddf329f1d045ea",
-      "size": 1863568,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -52,11 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.45",
+      "platform": "all",
+      "required": true,
+      "sha256": "874ed72b805d6a57e836d55e04372f55ad138cd99418feca34ddf329f1d045ea",
+      "size": 1863568.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@952f5f5/v2.1.45/patch_2.1.45.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "dRgB0OZoCl+37Qtz6o9k6q3V7gZAhgA/UDTzi021gOFm0UPiPM/5neTeEVMeU/1fNMrj+L++D8U4yo+h/FKStFf4hfr2ew6MBfVPvPWfVnKcwCFyH4bfGLbCihWS/2ONClgbBBu3sWtC6ry9ERGGwHSfoB76IxIsMR+ABtDbpovs7/la3Qr+Qtuo5mxzVgncgRioDzsLwk4VHmdTN8h8LkVeMLSCMUnE73iO64o9ApmCU7WB+VQ4fiLvjXCloBme3FvsAHFwRrXh9vij2qVcV1MwN8odsfxluSOKy7aslYuTNWH+cXbmlbXVcrV5GXLpZGRM6SalXHQygb/Gtj5Ekg==",
+  "version": "2.1.45"
 }
