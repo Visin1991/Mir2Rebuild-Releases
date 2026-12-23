@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800589951.0,
+  "expires_at": 1800590466.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797997951.0,
+  "generated_at": 1797998466.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.38 热更：修复英雄左上角血条与头顶血条不一致（例如 703/1512 vs 满血条）的问题，同步清理旧热更包并启用自动保留最近 5 版机制！",
+  "notes": "v2.1.39 热更：全面唤醒 AI 英雄参战表现（[F]服务器AI与[智AI]的英雄在打怪/混战/挨打时自动协同前冲挥刀施法、远程英雄追击途中即时释放雷电/火符并补齐弹道特效，同时补齐[智AI]打[F]AI时的权威英雄协攻）！",
   "packs": [
     {
-      "file": "patch_2.1.38.pck",
+      "file": "patch_2.1.39.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -46,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.38",
+      "id": "patch_2.1.39",
       "platform": "all",
       "required": true,
-      "sha256": "3d1d56ed0b73f70ce765501e0d3b68de6466feb08bc50fbe572953fd676381e4",
-      "size": 1834960.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@d2fbfa9/v2.1.38/patch_2.1.38.pck"
+      "sha256": "95f025e152c6d5f80b64445eb66199f5b53479d22d3f3311e5d349bd355f31ee",
+      "size": 1837360.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@a1a4f26/v2.1.39/patch_2.1.39.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "f9iQfdYt4LNqGhs9SC+ig+ojPgDtThG2k40MmIxoy0iAynfXX/kiA9zxcO2DLJQbjVtLtNWVwy9UWmkOO0/xZv2J9SF9/p/0m0/qbl85wyrOrAK26T5PIJ+Y6ifGxWcaPVQkCuUlTtFZdsXdFmLowStnVp1ZUMfnIIQCnF8MVzYK0w3LcbFgg3W6U0pD0MgYJ1wuJ+KK5qQ3bKXApWPlwv5a3EeczuxcJQ1edB+6JOyw8NPk1QjyzTSPvubeD6YYT0xQCsyaLgK9iEQ7N6zeYOoURSCheoPdy191RoOKGNoor27U+ter22VWPOC2uNsLfVegbIBOYIP4DC42beRJ0g==",
-  "version": "2.1.38"
+  "signature": "LWQrl98iGoGYj+HlfmmKeHzTELLhPItOUIrG/in1WSl2KFhzeD53q0ieRJIyd43WUFCHjT8s3k7cIfZovhL9aNQAlXjtc2VddHxx4bPkA2SGqcAj9Y8d254JaBkGTIk9SY5YKukAZbSBW5Vdj7gYYuy/MGPmm8hQxYNY+biXzruxrydef0ijxHFpI1RNA2NejEBlB7AJQnc9hSsBIEkfLSa2gj04768X7+kntXkN2wgX8S8MvZL+Vj5RGhE8cFjUVq08EfXSJ6R1dJAZ4zzSx57vQGB3uPfVGNUJnD40iCWaOfSwtbh8zqVocYE4d8Paj22+RiXB/JV/wbp5zNhDuw==",
+  "version": "2.1.39"
 }
