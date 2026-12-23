@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.33",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800580334.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797988334.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.33 热更：彻底根治英雄反复召回/消失BUG（清除跨玩家战斗事件self_hero_*广播泄漏+客户端归属校验），并实装智能AI与720服AI英雄真实协同攻击、反击与挥刀动作（霸者大厅/世界Boss/攻沙/行会战生效）！",
-  "generated_at": 1797988334,
-  "expires_at": 1800580334,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.33",
       "file": "patch_2.1.33.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.33/patch_2.1.33.pck",
-      "sha256": "d32b80358948333b4be5f53d4df01d67d2edd9641d8f76b035ff8536666378bf",
-      "size": 1826096,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -52,11 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.33",
+      "platform": "all",
+      "required": true,
+      "sha256": "d32b80358948333b4be5f53d4df01d67d2edd9641d8f76b035ff8536666378bf",
+      "size": 1826096.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@fdfe32d/v2.1.33/patch_2.1.33.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "kQhTph4svUoG5k52trHL/zR+lNI01LlwEDeYsUSUl8wqajVKgZvXF0Abtxro6uBktg+LOIkPOhUKO/Cod35aT/6adwxS1QJHgxbaD1Nj3cC9fYTlt6sUjIwJAQGJQW2tjoCUAbuzrTlIntvlEGznzUbGSDYk7rFdxhtu7q9xECyuwzkkh2cRa3a7N+YptkrKFCoE3Ez+nu85Y40BKoysgPkINKpe2YoWxw+7qqGOMGbscz1jx4AtTanD5VKHxsjiSL9OwbmblIS8hXSvJTpHuG3ThNKOU2hJoR9loUlNuJa12U+fvtT7cmWSLvxHvMnCL828+WI9DVvCUAvYDSGUDQ==",
+  "version": "2.1.33"
 }

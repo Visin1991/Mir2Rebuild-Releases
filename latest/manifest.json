@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800579532.0,
+  "expires_at": 1800580334.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797987532.0,
+  "generated_at": 1797988334.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.32 热更：挂机自动分流严格限定在初始新手图且等级<35级生效，并新增顶部6秒倒计时确认条（可点「立即前往」或「取消」留在当前图）！",
+  "notes": "v2.1.33 热更：彻底根治英雄反复召回/消失BUG（清除跨玩家战斗事件self_hero_*广播泄漏+客户端归属校验），并实装智能AI与720服AI英雄真实协同攻击、反击与挥刀动作（霸者大厅/世界Boss/攻沙/行会战生效）！",
   "packs": [
     {
-      "file": "patch_2.1.32.pck",
+      "file": "patch_2.1.33.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -46,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.32",
+      "id": "patch_2.1.33",
       "platform": "all",
       "required": true,
-      "sha256": "95909c5581bc44a3e734b55edc2dcded67098cfd28e6a080c086d5ad6a44ee6b",
-      "size": 1824080.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@1a508d4/v2.1.32/patch_2.1.32.pck"
+      "sha256": "d32b80358948333b4be5f53d4df01d67d2edd9641d8f76b035ff8536666378bf",
+      "size": 1826096.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@fdfe32d/v2.1.33/patch_2.1.33.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "AVzsdj81CoEd+vxNP5hfHaBpS+lUPIWQLdzKrFD1yL4eSeVb15kDZf17AyPGnVU5cz32rNiXpm7JaNwwZvXFGXgcJk6vHiL24R8x/0BjaJcQh5mhhndEOh4cpXiiosZkTcQQXtzADSTDjNfOYnfADbQxFkXMBJ7clr8MMX+Q09rJUBVkq7aiHMaY0AF5/87/Qvqb/xfC5iiMplX+n2eIzxDnJoYv2UEklVOwZFTt5HhKjfKUKvn0zN9Rpsr0s1hTR6XWpsfk+2+XVlZVIJ5ZcCPqDnsQLJokSOOjikW5umdsPEMDFbhJZOyqH9JzqBeObNAokwZGW0xTc06xTkCSUQ==",
-  "version": "2.1.32"
+  "signature": "kQhTph4svUoG5k52trHL/zR+lNI01LlwEDeYsUSUl8wqajVKgZvXF0Abtxro6uBktg+LOIkPOhUKO/Cod35aT/6adwxS1QJHgxbaD1Nj3cC9fYTlt6sUjIwJAQGJQW2tjoCUAbuzrTlIntvlEGznzUbGSDYk7rFdxhtu7q9xECyuwzkkh2cRa3a7N+YptkrKFCoE3Ez+nu85Y40BKoysgPkINKpe2YoWxw+7qqGOMGbscz1jx4AtTanD5VKHxsjiSL9OwbmblIS8hXSvJTpHuG3ThNKOU2hJoR9loUlNuJa12U+fvtT7cmWSLvxHvMnCL828+WI9DVvCUAvYDSGUDQ==",
+  "version": "2.1.33"
 }
