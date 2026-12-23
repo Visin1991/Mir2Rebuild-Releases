@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800656352.0,
+  "expires_at": 1800656902.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798064352.0,
+  "generated_at": 1798064902.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.63 紧急热更修复：修复 v2.1.61 迈步踩进传送门时因走路动画尚未结束(is_busy)吞掉触发导致进不去皇宫的 bug！现改用 _portal_pending_fire 锁存，且必须先踩过非传送门格才重新武装（双格门洞 26,30↔25,31 不误弹回，主动踩门 100% 进出顺畅）！",
+  "notes": "v2.1.64 热更修复：重构传送门防弹回为无状态 _portal_spawn_dst（彻底移除易卡死的 moved_tile/armed 状态机）！落地/拉回同目标门洞绝不误弹回，迈出非门格后踩进任意门洞 100% 即刻切换地图，并附带 PORTAL_TRY/PORTAL_BLK 实时诊断日志！",
   "packs": [
     {
-      "file": "patch_2.1.63.pck",
+      "file": "patch_2.1.64.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.63",
+      "id": "patch_2.1.64",
       "platform": "all",
       "required": true,
-      "sha256": "cc4d8e7c469cc269270eaf6bf0622359b834c6369835923f8bb830e2661fa104",
-      "size": 1907108.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@e1a8337/v2.1.63/patch_2.1.63.pck"
+      "sha256": "5cc238cb9aeabbb8874cde12ca24ef3230a23311771e8e625599dae2ce585892",
+      "size": 1906948.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@f6bcafd/v2.1.64/patch_2.1.64.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "ZhOW8HjyG3592zT/N1nLpx7WsHqnLnCUDnSJZ2SgKyYhNS5qrQ18DryMnD+rII6Sr7OYDK+33jeG2m6WTz1vUqvTgn2swR+lsvrkaS3F12UG8HMd2mrJFi04PUGAAd1jxcm0Th+X+OvJ1h7xWSwi+mN5SAJYP46nXxBUwxVByU7JR4+Y3u4/KFYQOMGeXABQt7fPoY51iHuqTstWd5aWrDmoB3LozCBIzdCbP17lWBcrUxBBlRviQpMmbb3ynTi9wYEw7o1+o8OONaUsW6APpqxDJOLHJg2tOTQn+uRBh+rOpQgVXUUzxsMyAvY7fF3vBt8kmcOvu8YU6RFoSSDBcw==",
-  "version": "2.1.63"
+  "signature": "eyNGzSar6Asb7gOfE8Ng3q/KymczgpRZe2ehzaRMaZqHGglpp4XjBx0ZekOWQB41vYc5A7VD7n+7Vm87+qpoJQYKzIit2Rjm2+D/BB5tYGkEUSX1luyTNxpPG9nYkAiIkopc2gVnjiT1duTP5w5y84n5zgpBPJIkaQ9zDaiJBMair/ehO7fwcL3M+HSCiVEKeCBbp/DqFqbFSbMUxh/taKtLtGq3VVRjxYpNL1Uho9WMi6mGRu5l6zDOqdtVv5ITLRYfBojc8kfF+7LUO+apV2B0hyOlNP9uO9uPQoBVxH6PkVLwkA8KX+rV1X0twQ+pyRFvj0c7yLF8ClTY4oWkcw==",
+  "version": "2.1.64"
 }
