@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.41",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800592963.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798000963.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.41 热更：合并 PR #1 Stage 1 性能升级（客户端启用 S2C_BOTS_SYNC 差分同步协商，大幅降低流量并兼容旧版本；服务端上线异步存盘、8分片Bot调度、3x3空间网格+3人集火）！",
-  "generated_at": 1798000963,
-  "expires_at": 1800592963,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.41",
       "file": "patch_2.1.41.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.41/patch_2.1.41.pck",
-      "sha256": "7646fc352d3e92ad65ddefc3bd9454f49420ce16607fcbb16b197d19528ef1d2",
-      "size": 1851824,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -52,11 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.41",
+      "platform": "all",
+      "required": true,
+      "sha256": "7646fc352d3e92ad65ddefc3bd9454f49420ce16607fcbb16b197d19528ef1d2",
+      "size": 1851824.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@b9fe0bb/v2.1.41/patch_2.1.41.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "gDm57Lwf6H3I6WZNV8prttebIYHOec7kgCSV9vNli5DRWWsJ+OHDzQibQgi5laojDfba7lqcjzDPmxe8iRrKHi6FrZEoa+C9sXoFdzp44Vy9h7GXGNK/L42fcObCZiRlEKbFkl0N/Ir+OI9zNIcb9DUQH1QV0u94QGXBO5mdKDjiMU1nYw9QqbaJVFt1E6tmUAQ7JyGBaBblkFHEL84yfSVpPF6MSMoM89Mcuwne04S2OT8VTvAvMZpCTsAwmAMjP/ERGNPARhpgMtgL+2N9vvldJdqQ1JDn/3NLJKKm8r0P5gb+8TcOgmxwlvrwHpMYNtLaQlRLao2uspQYjkh9BA==",
+  "version": "2.1.41"
 }
