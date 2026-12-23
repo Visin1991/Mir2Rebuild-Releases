@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.47",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800611791.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798019791.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.47 热更：上线双层AOI远景军阵LOD渲染+沙巴克战线HUD(千人攻沙更流畅)；自动回收升级通用保护规则(空槽/跨职更高属性与价位/拾取推荐倒计时宽限窗口全保护)！",
-  "generated_at": 1798019791,
-  "expires_at": 1800611791,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.47",
       "file": "patch_2.1.47.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.47/patch_2.1.47.pck",
-      "sha256": "d8f4196e119ff7e2dbe98947e372074eb5d5a6700a14a56ab54e3f1944200a1c",
-      "size": 1875204,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -53,11 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.47",
+      "platform": "all",
+      "required": true,
+      "sha256": "d8f4196e119ff7e2dbe98947e372074eb5d5a6700a14a56ab54e3f1944200a1c",
+      "size": 1875204.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@62d4c73/v2.1.47/patch_2.1.47.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "E2zmd24a0GVyWE9Pr47FVwOGRviEC0YBCvYqDiqWgEveshXz4ocI2xP1uNacyLyWkhXbSY+GwkUKa+2MM7wg1fllWNcADm9a0xW6Cb/LS3UuHb9CUwOHdi5OO88LLw0uJuurXF/XJf/aYzYWi3OlAksS3l+o9ALbUD3/g1Rl3qzRJHdOz5tqcmXPJKSXpgRMaK3EjxlbpvAfdroEIQm9Y6Wsek9/ZcBuXeKTdLsiHbABy2a9b9qkbj6bRpSHp1z+B5Z1f6P1WkC/3eQ4jjXdktz9GOxxRnkvV8oWiwmihON9w2+IbDq03kHnoVkJzNAcPIun//vW4cayABVZ2tzO5Q==",
+  "version": "2.1.47"
 }

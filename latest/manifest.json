@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800611503.0,
+  "expires_at": 1800611791.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798019503.0,
+  "generated_at": 1798019791.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.46 热更：飞安全区/传送落点及英雄生成严格防重叠；平衡合击PvP伤害上限(45%/42%/溅射22%)防秒杀同级同装；打通法师AI/英雄/真人全链路【魔法盾】与泡泡同步；拾取触发推荐换装时延迟自动回收，且自动回收严保40级六大重甲(法神披风等)！",
+  "notes": "v2.1.47 热更：上线双层AOI远景军阵LOD渲染+沙巴克战线HUD(千人攻沙更流畅)；自动回收升级通用保护规则(空槽/跨职更高属性与价位/拾取推荐倒计时宽限窗口全保护)！",
   "packs": [
     {
-      "file": "patch_2.1.46.pck",
+      "file": "patch_2.1.47.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -36,6 +36,7 @@
         "scripts/ui/TouchControlsV2.gd",
         "scripts/world/AlignedMagicCache.gd",
         "scripts/world/FakePlayerActor.gd",
+        "scripts/world/LodCrowdLayer.gd",
         "scripts/world/MirActor.gd",
         "scripts/world/MirMapRenderer.gd",
         "scripts/world/MirPathfinder.gd",
@@ -46,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.46",
+      "id": "patch_2.1.47",
       "platform": "all",
       "required": true,
-      "sha256": "955649b23202e77fc03003cf08cde07f43dc53e21b4cf549eb160413c9c0c35d",
-      "size": 1866480.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@54a85a4/v2.1.46/patch_2.1.46.pck"
+      "sha256": "d8f4196e119ff7e2dbe98947e372074eb5d5a6700a14a56ab54e3f1944200a1c",
+      "size": 1875204.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@62d4c73/v2.1.47/patch_2.1.47.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "llfuazIoVhugYzfzJQGP0b95mDe0/mIDHngAaOkzMs02Ju0zKSnU8HD3YYoCBHBjA3RqVER5/2EPShiAkL8gim85fFFVHOlAHbeiTzc41+AlxlEbY1z9XQDTxx4z9Gtv1fMAtargeBXbdrgExFxjcwicvayB1rXwGoDIA4MxlL3IaztCUB/KM6osFmk8TY0BAjYrcZ1N9yjWnOXyaXsy96mCPk3UvNafDZSDIS1Mu38/IimvgmILwmPCwLpfM8KVCIgbp1g+2XLWGt6kQ0PAYysuZEwcXsgUrXf2YJFKgoOjcgXlRbx+52rU8jkQY1N9lKCqoEfoyb/nypHA/uZtUw==",
-  "version": "2.1.46"
+  "signature": "E2zmd24a0GVyWE9Pr47FVwOGRviEC0YBCvYqDiqWgEveshXz4ocI2xP1uNacyLyWkhXbSY+GwkUKa+2MM7wg1fllWNcADm9a0xW6Cb/LS3UuHb9CUwOHdi5OO88LLw0uJuurXF/XJf/aYzYWi3OlAksS3l+o9ALbUD3/g1Rl3qzRJHdOz5tqcmXPJKSXpgRMaK3EjxlbpvAfdroEIQm9Y6Wsek9/ZcBuXeKTdLsiHbABy2a9b9qkbj6bRpSHp1z+B5Z1f6P1WkC/3eQ4jjXdktz9GOxxRnkvV8oWiwmihON9w2+IbDq03kHnoVkJzNAcPIun//vW4cayABVZ2tzO5Q==",
+  "version": "2.1.47"
 }
