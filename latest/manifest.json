@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800608511.0,
+  "expires_at": 1800609407.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798016511.0,
+  "generated_at": 1798017407.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.43 热更：修复自动回收/一键回收跳过白板祖玛武器(裁决之杖/骨玉权杖/龙纹剑)，回收后自动进3天双倍赎回列表；极品/+1~+7/屠龙级神兵仍严格保护！",
+  "notes": "v2.1.44 热更：升级大号分组版回收设置与高阶找回面板(620×520)；新增魔血/虹魔装备系回收选项(默认开启自动回收，严保魔血石与极品)；雷霆/战神/圣战/法神/天尊系均默认关闭！",
   "packs": [
     {
-      "file": "patch_2.1.43.pck",
+      "file": "patch_2.1.44.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -46,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.43",
+      "id": "patch_2.1.44",
       "platform": "all",
       "required": true,
-      "sha256": "a437bcc4a4ed050b579d3a0efe0a2ab7054d81da4d7d382a9c0fa50079f48318",
-      "size": 1855792.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@2f70057/v2.1.43/patch_2.1.43.pck"
+      "sha256": "128034e51f58c74bd268c5c7d9282c1fa6e625f79c83ce090f330632fa08a908",
+      "size": 1861648.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@461bb52/v2.1.44/patch_2.1.44.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "fNcK8a5UNvxMgaPOmeXuzaJ9bTylv5ESpJt6XXFDUnl5rX7ORgmZrs/qaUJ8NfELT5STNWE2gwfBin/fmjbPObQ2obZkiGc6qdJW5t/T5IjGKFh/15XEF89YxGrh6ZKag3+HWkymmz1C+nesWk7qN3d6t4ZNqgLpsdMx9YP6D1Grz6F4B1LvCRolCldbYW2RBvwZfvJeOguX3kcGbmQwgCNdj1hJeyriXcuMCqR+3zMaXjW6ALLgDcV188NjD22mbUHHSR97nNdkKxCGwvn1+Uvon2QbFc7XbxkJpjqkBiBVLCySjonuBV1wDES/h2YPBDJ3bT8WDYxFpAb1loKJXg==",
-  "version": "2.1.43"
+  "signature": "DKPyZKL2EkBfB9LCSsA/S6U1zxqYci0JipRaOnRhC1I/XjTNqoAhpIMNFx2UC+lVoO+iLcY0lMx4zArllIkMmKQHCWnP+4w8kZe7Fbx4nKEXr+ob/tlKsxaeRBiaEjLAjI6jDRmLiXGPahgiP6IZDhp7eOEBzYxBGFFZ/2obqKy7866qHOTjJ5zERf8goot0mEjaUHb84mABeU/IrCUrCbTynESYoO/EVzd9gAZcoAf6UxlEJRA9YdBguq/0FAeVTqxc7BlhuzScGH7V2un6XxA0Y8uvBTT5k4ZkVsqCHNLNuDtzo6xYDpV/i+N27DttZ1NEXqYy7a8fXIK+Cd0HUA==",
+  "version": "2.1.44"
 }
