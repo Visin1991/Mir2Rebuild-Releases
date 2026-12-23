@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800616590.0,
+  "expires_at": 1800620459.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798024590.0,
+  "generated_at": 1798028459.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.50 热更：安全区内取消对其他玩家/AI/怪物的移动碰撞（仅保留 NPC 实体），防止团战集结时在安全区走不开路；云端 900 单位会战不中断！",
+  "notes": "v2.1.51 史诗团战热更：攻击频率拉满+严格最近集火、法师95%+冰咆哮/火雨AOE、无友伤火墙抢阵地、AI合击CD好即放、Lv.31+魔法盾全模式可见、霸者大厅大号发光占点圈+顶部计分板、手机全屏军团视野(200近+400远)！",
   "packs": [
     {
-      "file": "patch_2.1.50.pck",
+      "file": "patch_2.1.51.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.50",
+      "id": "patch_2.1.51",
       "platform": "all",
       "required": true,
-      "sha256": "9ac3b4e84818f72eb7728a72031121e08dd39458842d30d5c9634d9916467829",
-      "size": 1877572.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@a9a3ad5/v2.1.50/patch_2.1.50.pck"
+      "sha256": "90bedd56aef9dbd5710b34c2a653cef5cb08d856e0837811f774d20217be9745",
+      "size": 1900004.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@1317ee0/v2.1.51/patch_2.1.51.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "rln3pjKfITYKfPOTM1wJtAeDehiRNSdP0zwXTG1UjHBSxmVEi1Mn0tjweIHtNpKu/4TOvg7ZOGlvtY9mX0sTxaY6mkuTZ/jk7XawvkjtTr7OlqN7i4BWU8asZXp9zseJNlquf9wWS4BCGtmpptAml2bW8AzK2K21sMsFOzUenWfsXqY5hGJRfhlMKwyNR+ODycdD/sR+sNkIKwnej8PmCB5WQZWMQ3ioJLP+GCYFEdEAzrXeI7U+/AiklCo2U/mgFA7M486XR1BeUiTSLKbq2jp2m4zRwDEmyi8Bb3EVWGVuB8pxL1bO+GcNHDDvbtzTHNT2za2pw5jbdGQNAXqiFw==",
-  "version": "2.1.50"
+  "signature": "iH1NXsvZw07tpOVb1zWrUjRKuQZiyEjv+aJ7Mv6vqxNq+PJxdT0KKZlU/mCDb6GdRxpLa5uKgh6N1ACN3J5kzTn6WnQr5uqZcYE67dC9CS5sXghxVk5guQvQ6t6iVC8gm0GAgG0ZnolYwnd6qzZubxsSMI+bGUsMEq3cqXhawEkvon1FNQW5yra6Gb4GPs0WoSZE2RjXaQJeOchQgdqdx3anp7mEwkx8iWF3ojP6s7RZm/qAR8uyaaWlM5fy6CyQHVJ7R1n8F+68Faxe1MzxJZt82W3H92WmN7htwzrMrbd0SbI8JX8L6mJk+qmqBW2Q7ij1hOY1kcVnl80dZzCWNQ==",
+  "version": "2.1.51"
 }
