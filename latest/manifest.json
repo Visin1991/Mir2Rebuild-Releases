@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800656902.0,
+  "expires_at": 1800657400.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798064902.0,
+  "generated_at": 1798065400.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.64 热更修复：重构传送门防弹回为无状态 _portal_spawn_dst（彻底移除易卡死的 moved_tile/armed 状态机）！落地/拉回同目标门洞绝不误弹回，迈出非门格后踩进任意门洞 100% 即刻切换地图，并附带 PORTAL_TRY/PORTAL_BLK 实时诊断日志！",
+  "notes": "v2.1.65 热更：传送门切图恢复为稳定踩上即进（摇杆跑动/行走踩门直接进入，无需停步），并为封魔皇宫新增朝向退出校验（正门需朝下/右下/左下、同心小径后门需朝下/左下/左才触发退出，进门被堵不会误弹回）！",
   "packs": [
     {
-      "file": "patch_2.1.64.pck",
+      "file": "patch_2.1.65.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.64",
+      "id": "patch_2.1.65",
       "platform": "all",
       "required": true,
-      "sha256": "5cc238cb9aeabbb8874cde12ca24ef3230a23311771e8e625599dae2ce585892",
-      "size": 1906948.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@f6bcafd/v2.1.64/patch_2.1.64.pck"
+      "sha256": "7c37b273968073e5e7809dbec423d20fb2a22455e0ae173e952f32d9db4da630",
+      "size": 1907172.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0f5336a/v2.1.65/patch_2.1.65.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "eyNGzSar6Asb7gOfE8Ng3q/KymczgpRZe2ehzaRMaZqHGglpp4XjBx0ZekOWQB41vYc5A7VD7n+7Vm87+qpoJQYKzIit2Rjm2+D/BB5tYGkEUSX1luyTNxpPG9nYkAiIkopc2gVnjiT1duTP5w5y84n5zgpBPJIkaQ9zDaiJBMair/ehO7fwcL3M+HSCiVEKeCBbp/DqFqbFSbMUxh/taKtLtGq3VVRjxYpNL1Uho9WMi6mGRu5l6zDOqdtVv5ITLRYfBojc8kfF+7LUO+apV2B0hyOlNP9uO9uPQoBVxH6PkVLwkA8KX+rV1X0twQ+pyRFvj0c7yLF8ClTY4oWkcw==",
-  "version": "2.1.64"
+  "signature": "XicBIF3cV+C5AloUjfxP4rm97ao+AMxqv+CGRjdvhnlYiJDxGqTnDBdSNPMsZrnBgGZ3Bb/W+L9+cWnoUmYriNLghoeUgXbdFm7H6uFur+alaTehR+0w8ury1L0UNFnQxcH5n4hWH154hDreZvKcanv6exoink34Ve3beshYZbS/HwMpn0KIMfn/tuZnQcL9WBiH8eh8H66xYDx9vPIAtWrXUXlwiuKT40pj1zlKhQCjO5w3n+FrphZg8Q1o640q85UaQE/xHhYOaNOVjEByII0btqhwnyEeunNDoOKSGEgdc22Q7pGNv1PM4+qkQ9BhLfJmHfLyTW1gQtX4liwFkg==",
+  "version": "2.1.65"
 }
