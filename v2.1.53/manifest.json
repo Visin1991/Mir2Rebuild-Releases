@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.53",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800648708.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798056708.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.53 热更：合入 PR #10（非安全区防穿人/穿怪碰撞，客户端+服务端双端校验，安全区内仍畅通无阻）与 PR #11（土城 map_id=3 移除常规小怪，主线任务迁至蜈蚣洞 D601，保留世界Boss/攻城刷新）；完整保留原版 Magic.wil 金色魔法盾、r=6 占点光圈、200+400 双层 AOI、火墙抢点、合击与行军即时接敌。",
-  "generated_at": 1798056708,
-  "expires_at": 1800648708,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.53",
       "file": "patch_2.1.53.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.53/patch_2.1.53.pck",
-      "sha256": "c4cf7760e187b9493881974122f1c1212c8c6c7131a5ea750903e2d72310a835",
-      "size": 1899972,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -53,11 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.53",
+      "platform": "all",
+      "required": true,
+      "sha256": "c4cf7760e187b9493881974122f1c1212c8c6c7131a5ea750903e2d72310a835",
+      "size": 1899972.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@30995ec/v2.1.53/patch_2.1.53.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "QWDMNb5+pLqo7Kh7kRIzSJcjiz4q2XAZS9Nw6aYKdm0+TnJJOkOqLyDaH6c61d3hXNkfqk/OgW8sYt7UlG/VkBrWZBlDnDxBgP8VO3K904WKc76/KDA8WBwki4fjoqxviYGd2DjNl/c6Bk9t4t+U2hiqDUt/npfUPsfQGPvRF1sjugu5X2owS3byF/B6NurKZ+4KGOz8e/KEeDRxzIeFUbTvrgHW/Q0aoaaSvh17smHpzink3QYF3ynRd/0w21cqr5zMgLUER6wLHjtnkG+Xq6dPkGJ0z87H6ZU3hBK0UfvgVs4lNFnd7TVE2O6UK6tUw9+l6LF8tZ+jXOL1jcHvyA==",
+  "version": "2.1.53"
 }
