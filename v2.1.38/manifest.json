@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.38",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800589951.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1797997951.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.38 热更：修复英雄左上角血条与头顶血条不一致（例如 703/1512 vs 满血条）的问题，同步清理旧热更包并启用自动保留最近 5 版机制！",
-  "generated_at": 1797997951,
-  "expires_at": 1800589951,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.38",
       "file": "patch_2.1.38.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.38/patch_2.1.38.pck",
-      "sha256": "3d1d56ed0b73f70ce765501e0d3b68de6466feb08bc50fbe572953fd676381e4",
-      "size": 1834960,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -52,11 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.38",
+      "platform": "all",
+      "required": true,
+      "sha256": "3d1d56ed0b73f70ce765501e0d3b68de6466feb08bc50fbe572953fd676381e4",
+      "size": 1834960.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@d2fbfa9/v2.1.38/patch_2.1.38.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "f9iQfdYt4LNqGhs9SC+ig+ojPgDtThG2k40MmIxoy0iAynfXX/kiA9zxcO2DLJQbjVtLtNWVwy9UWmkOO0/xZv2J9SF9/p/0m0/qbl85wyrOrAK26T5PIJ+Y6ifGxWcaPVQkCuUlTtFZdsXdFmLowStnVp1ZUMfnIIQCnF8MVzYK0w3LcbFgg3W6U0pD0MgYJ1wuJ+KK5qQ3bKXApWPlwv5a3EeczuxcJQ1edB+6JOyw8NPk1QjyzTSPvubeD6YYT0xQCsyaLgK9iEQ7N6zeYOoURSCheoPdy191RoOKGNoor27U+ter22VWPOC2uNsLfVegbIBOYIP4DC42beRJ0g==",
+  "version": "2.1.38"
 }
