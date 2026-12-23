@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.52",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800622027.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798030027.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.52 热更：魔法盾改回盛大传奇原版 Magic.wil(3890/3900) 金色蛋壳贴图；占点光圈缩小至 r=6 完整入屏；修复赶路无视贴脸敌对与集结罚站，AI与英雄见敌即打、即时切最近目标、法师不断蓝全程冰咆哮/火雨！",
-  "generated_at": 1798030027,
-  "expires_at": 1800622027,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.52",
       "file": "patch_2.1.52.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.52/patch_2.1.52.pck",
-      "sha256": "00a7efdbe6ecbe2e913a2028cf8012e61d139c048fcc2a67fcb6b6a0edb8639d",
-      "size": 1899524,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -53,11 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.52",
+      "platform": "all",
+      "required": true,
+      "sha256": "00a7efdbe6ecbe2e913a2028cf8012e61d139c048fcc2a67fcb6b6a0edb8639d",
+      "size": 1899524.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@238bb8b/v2.1.52/patch_2.1.52.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "a6LF/n/u5Px25SqHnoH23x9S/BZhA5GUAFwG+N5vImvL+7KJy3T181cc5a2iL+G8x/sAGYv2nn9pNNdKTC48bXrDuVbIHPTE2jZ3eoputTsF3iB/54iMuoYqUy43Kx/S7aEc7AyeSv2Mb/uzgi4/SLThSy5qUGeoyEVIkoC5AHiLvEHuuoN/MzCoE89wdbj+muMBzGH84kkVvc6AuvLEGXT1z2K6kvfmLeBu8WihLiGQXDwRQiWLrsVI7NZzx8l7T3uk+MqpeuLPlvUyyurTHuJF7H4QyMr3cgmGwjXVBH3eRkw4FqNuvdDR4y5lli7OKbxtro+TNAxsn/XGBtwdQQ==",
+  "version": "2.1.52"
 }

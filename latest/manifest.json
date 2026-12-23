@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800620459.0,
+  "expires_at": 1800622027.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798028459.0,
+  "generated_at": 1798030027.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.51 史诗团战热更：攻击频率拉满+严格最近集火、法师95%+冰咆哮/火雨AOE、无友伤火墙抢阵地、AI合击CD好即放、Lv.31+魔法盾全模式可见、霸者大厅大号发光占点圈+顶部计分板、手机全屏军团视野(200近+400远)！",
+  "notes": "v2.1.52 热更：魔法盾改回盛大传奇原版 Magic.wil(3890/3900) 金色蛋壳贴图；占点光圈缩小至 r=6 完整入屏；修复赶路无视贴脸敌对与集结罚站，AI与英雄见敌即打、即时切最近目标、法师不断蓝全程冰咆哮/火雨！",
   "packs": [
     {
-      "file": "patch_2.1.51.pck",
+      "file": "patch_2.1.52.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.51",
+      "id": "patch_2.1.52",
       "platform": "all",
       "required": true,
-      "sha256": "90bedd56aef9dbd5710b34c2a653cef5cb08d856e0837811f774d20217be9745",
-      "size": 1900004.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@1317ee0/v2.1.51/patch_2.1.51.pck"
+      "sha256": "00a7efdbe6ecbe2e913a2028cf8012e61d139c048fcc2a67fcb6b6a0edb8639d",
+      "size": 1899524.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@238bb8b/v2.1.52/patch_2.1.52.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "iH1NXsvZw07tpOVb1zWrUjRKuQZiyEjv+aJ7Mv6vqxNq+PJxdT0KKZlU/mCDb6GdRxpLa5uKgh6N1ACN3J5kzTn6WnQr5uqZcYE67dC9CS5sXghxVk5guQvQ6t6iVC8gm0GAgG0ZnolYwnd6qzZubxsSMI+bGUsMEq3cqXhawEkvon1FNQW5yra6Gb4GPs0WoSZE2RjXaQJeOchQgdqdx3anp7mEwkx8iWF3ojP6s7RZm/qAR8uyaaWlM5fy6CyQHVJ7R1n8F+68Faxe1MzxJZt82W3H92WmN7htwzrMrbd0SbI8JX8L6mJk+qmqBW2Q7ij1hOY1kcVnl80dZzCWNQ==",
-  "version": "2.1.51"
+  "signature": "a6LF/n/u5Px25SqHnoH23x9S/BZhA5GUAFwG+N5vImvL+7KJy3T181cc5a2iL+G8x/sAGYv2nn9pNNdKTC48bXrDuVbIHPTE2jZ3eoputTsF3iB/54iMuoYqUy43Kx/S7aEc7AyeSv2Mb/uzgi4/SLThSy5qUGeoyEVIkoC5AHiLvEHuuoN/MzCoE89wdbj+muMBzGH84kkVvc6AuvLEGXT1z2K6kvfmLeBu8WihLiGQXDwRQiWLrsVI7NZzx8l7T3uk+MqpeuLPlvUyyurTHuJF7H4QyMr3cgmGwjXVBH3eRkw4FqNuvdDR4y5lli7OKbxtro+TNAxsn/XGBtwdQQ==",
+  "version": "2.1.52"
 }
