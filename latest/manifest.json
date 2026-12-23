@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800553476.0,
+  "expires_at": 1800578770.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1797961476.0,
+  "generated_at": 1797986770.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.29 热更：修复英雄忽现忽隐与无法控制bug（单一权威状态源+指令锁防乱序回弹+自动补回+PvP追击限距28格拉回+防打断滑步）！",
+  "notes": "v2.1.30 诊断热更：新增实时英雄/操控诊断日志面板（左下角LOG可开关）并自动回传关键事件至服务端，便于精准抓出严重bug根因！",
   "packs": [
     {
-      "file": "patch_2.1.29.pck",
+      "file": "patch_2.1.30.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -46,17 +46,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.29",
+      "id": "patch_2.1.30",
       "platform": "all",
       "required": true,
-      "sha256": "3cb3f953e7d90d7dfe0940658444d8b80d9eb430faaa237ff6b3943d143ef73e",
-      "size": 1810608.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@7083d51/v2.1.29/patch_2.1.29.pck"
+      "sha256": "254acf3ba7b8a3ea4a6f3b222a530ba62648b748eba70ac15f624ff035e57fd4",
+      "size": 1821040.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@d55cecd/v2.1.30/patch_2.1.30.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "QeYabzGktRkp7UDxPJKHWGzEILY+fB7ugR12QPHrZGorPSzrYP/YeDnexvddk8dVLMeIvi58u+WOvUZSmEiA8zn85bSscYrKyyuZfT6h4ij3Eb1efjGYxxXtPH8+iYaJGNeNeZf5TptZVBdCyu4ItKjDMtHcEeUGa/CxKH1waLMCcHAlENy43iSWS6glCXXlPLkZWrEDG2Cr7hEWmA2pBCDORsE4y+UasJGTfAZlBjEG0BieJFcE93YTWYZ7LHrKVme1bp9tlayz4C1TxtAPje8YO1P4tsweE2Ioz/fgs6BcL/mN1myfqfqok/WPJeooyWJo69rrj0tIrMbu/4NLtw==",
-  "version": "2.1.29"
+  "signature": "nfH/23HNOLWMojOi357aZ9n9wHOxkj4YOBNgna7G/hgt5XHwN3TVscLM+YTswMHWJC86zjYSQZgIvl4kPfcctHLWPURmdWj+T7fLJTmlt53HwkAyK9pv3f1nGfJzd8hW0N8jpAshZr0nhqPordliVKSm32rs3mCkpKfGdjgWxM1LjFgThpXwZB7SAy2giJ8Ae7anm/HPuRwpBcANvt2a4MkMar78CvAD5g2Nmq0G4TgOfKTAKQQFFFb044Olsypox78O+/etITX8DxWn8X/HGtlSxhzVExe7ue5VoskZ4lQvx/69xA0y3e1lH5vV43tKnBo22b5iqlWa68XgvgCeJA==",
+  "version": "2.1.30"
 }
