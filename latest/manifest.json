@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800655120.0,
+  "expires_at": 1800655389.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798063120.0,
+  "generated_at": 1798063389.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.60 热更优化：NPC 点击/触控优先级提升至最高（高于玩家、AI 与随从），并支持 6 格内一键直开对话；人堆里点击封魔谷【传送小姐】等 NPC 再也不会被玩家挡住！",
+  "notes": "v2.1.61 热更修复：彻底解决传送点人多堵门时来回自动退回地图的 bug！落点传送门默认解除武装（必须先离开落点格、再主动迈步踩上传送门才触发切图；服务端拉回也同步解除武装），从同心小径进封魔皇宫再也不会被无限弹回！",
   "packs": [
     {
-      "file": "patch_2.1.60.pck",
+      "file": "patch_2.1.61.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.60",
+      "id": "patch_2.1.61",
       "platform": "all",
       "required": true,
-      "sha256": "dc3f30c4cf2defd655838828815a13b4698d77b2e9b127f385d37ce014f60008",
-      "size": 1905732.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@821df22/v2.1.60/patch_2.1.60.pck"
+      "sha256": "056e436436b92a5d534a3d4cf0c99d1cf22a841a7ca894572cdbe2eec05590c2",
+      "size": 1906564.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@8fd8ae5/v2.1.61/patch_2.1.61.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "pdh7S1/kywYBB62Y2i2c3clCYl5XqCTMzuob8d3moBcTxV1wrlRGbslKagUD/5HRHyPpQ3ptxueGksuFwcVaVYkXEViV2Xng/rKHXcQiuPpq+I1LqiUGf/5rREusYpOSDAeYQ+5FEBAopKw9IrWdx42aRQ+Y4SwGXMF4SvUTznyQc22waiOxrQmQILb4/A53aHyNlcAb8tL1l67FV4P96yUxhZJRZ1lbx9IsRKfBYWm2MqNwROGDXWRXgf4rFuJE+TiGohSHswps5w0OTUvKhozOFi0LWR8tCoVVRCWnjW/219PF2xZmsxqFV/NPBzdMsLLAiCu2oORXLhqY4s43WA==",
-  "version": "2.1.60"
+  "signature": "aQKbgayyGiRgHO+NUd0s7KZtlalyJEdZQwxq+XGJ651p/9XufixRMK1Ig1QOS6aDCIrWNpOZnd93MvzKv1nkdMCPOz31Zl8PPJggwVbvSxbsOHe2kpNC53hN49P8dMXa1LayTXVNjY4JdR7Ly9zn2ul7HWdlr+hFDEfnS1367xP5/eHzmwkemF+jr6QBJEDTy6W5cVhOdrNzutTjR4xg65yEqGBUzbCvpYGnPFdrx4F/BMBMH1P7ULAp5xrTp6LepqsU74ZlS8ro3hmxSsWBs46qMK+BCkWpaUcq7cPO0uyoT++PblyjzOfac+PsFOVAtJwnY+ZI/kIfQ5miW+VCPA==",
+  "version": "2.1.61"
 }

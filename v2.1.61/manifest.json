@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.61",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800655389.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798063389.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.61 热更修复：彻底解决传送点人多堵门时来回自动退回地图的 bug！落点传送门默认解除武装（必须先离开落点格、再主动迈步踩上传送门才触发切图；服务端拉回也同步解除武装），从同心小径进封魔皇宫再也不会被无限弹回！",
-  "generated_at": 1798063389,
-  "expires_at": 1800655389,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.61",
       "file": "patch_2.1.61.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.61/patch_2.1.61.pck",
-      "sha256": "056e436436b92a5d534a3d4cf0c99d1cf22a841a7ca894572cdbe2eec05590c2",
-      "size": 1906564,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -53,11 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.61",
+      "platform": "all",
+      "required": true,
+      "sha256": "056e436436b92a5d534a3d4cf0c99d1cf22a841a7ca894572cdbe2eec05590c2",
+      "size": 1906564.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@8fd8ae5/v2.1.61/patch_2.1.61.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "aQKbgayyGiRgHO+NUd0s7KZtlalyJEdZQwxq+XGJ651p/9XufixRMK1Ig1QOS6aDCIrWNpOZnd93MvzKv1nkdMCPOz31Zl8PPJggwVbvSxbsOHe2kpNC53hN49P8dMXa1LayTXVNjY4JdR7Ly9zn2ul7HWdlr+hFDEfnS1367xP5/eHzmwkemF+jr6QBJEDTy6W5cVhOdrNzutTjR4xg65yEqGBUzbCvpYGnPFdrx4F/BMBMH1P7ULAp5xrTp6LepqsU74ZlS8ro3hmxSsWBs46qMK+BCkWpaUcq7cPO0uyoT++PblyjzOfac+PsFOVAtJwnY+ZI/kIfQ5miW+VCPA==",
+  "version": "2.1.61"
 }
