@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800655655.0,
+  "expires_at": 1800656352.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798063655.0,
+  "generated_at": 1798064352.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.62 热更：缩小封魔谷(4)安全区半径 18→8（仅保留传送小姐 232..248 中心广场，传送小姐仍在安全区内），把封魔皇宫正门外整段台阶(214..231)全部解放为全火力交战区！门外 300 人瞬间全面开打！",
+  "notes": "v2.1.63 紧急热更修复：修复 v2.1.61 迈步踩进传送门时因走路动画尚未结束(is_busy)吞掉触发导致进不去皇宫的 bug！现改用 _portal_pending_fire 锁存，且必须先踩过非传送门格才重新武装（双格门洞 26,30↔25,31 不误弹回，主动踩门 100% 进出顺畅）！",
   "packs": [
     {
-      "file": "patch_2.1.62.pck",
+      "file": "patch_2.1.63.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.62",
+      "id": "patch_2.1.63",
       "platform": "all",
       "required": true,
-      "sha256": "7735b82c1385d7777670a574374804af29f65ee76d952b09657c85f0640bf0bd",
-      "size": 1906596.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@aac835e/v2.1.62/patch_2.1.62.pck"
+      "sha256": "cc4d8e7c469cc269270eaf6bf0622359b834c6369835923f8bb830e2661fa104",
+      "size": 1907108.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@e1a8337/v2.1.63/patch_2.1.63.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "BKZPS1pry6gNeMq7I/rL3TEPf/64bQVqUyX/u8TtLeGzoT1dC0U19pjxfh9Jf9U9jCTLMd1e/3qNo/EhP5g111WdsMbsd6FKQnJdyoJwzEOb0Ll6XfmoH1l+8HjELfodYWrENNuRfgPXACE4UOqGMMnhXZKFpxgQ9wTYMvrPUjQMvctxx7a4/QDK1n3UQpjvKtqpPpzU2WAHj/v7uWJwZhDdbhltC5MmM7CrLSToD7igctVxOAPO5B8WzbKyI5QfaiqlRTPv/i3VnZeWSBtZAIEOQ4A48LeReQy5X1s85rIolAdJKR0nQjUO/fZGHZvOsitr7gX+g397S4x/YncbJQ==",
-  "version": "2.1.62"
+  "signature": "ZhOW8HjyG3592zT/N1nLpx7WsHqnLnCUDnSJZ2SgKyYhNS5qrQ18DryMnD+rII6Sr7OYDK+33jeG2m6WTz1vUqvTgn2swR+lsvrkaS3F12UG8HMd2mrJFi04PUGAAd1jxcm0Th+X+OvJ1h7xWSwi+mN5SAJYP46nXxBUwxVByU7JR4+Y3u4/KFYQOMGeXABQt7fPoY51iHuqTstWd5aWrDmoB3LozCBIzdCbP17lWBcrUxBBlRviQpMmbb3ynTi9wYEw7o1+o8OONaUsW6APpqxDJOLHJg2tOTQn+uRBh+rOpQgVXUUzxsMyAvY7fF3vBt8kmcOvu8YU6RFoSSDBcw==",
+  "version": "2.1.63"
 }
