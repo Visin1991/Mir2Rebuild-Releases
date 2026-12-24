@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800657400.0,
+  "expires_at": 1800674273.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798065400.0,
+  "generated_at": 1798082273.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.65 热更：传送门切图恢复为稳定踩上即进（摇杆跑动/行走踩门直接进入，无需停步），并为封魔皇宫新增朝向退出校验（正门需朝下/右下/左下、同心小径后门需朝下/左下/左才触发退出，进门被堵不会误弹回）！",
+  "notes": "v2.1.66 热更：新增沙巴克地下通道【极限之地(D701)】双向三口（武器店/衣服店/监狱，加上原垃圾口与正大门共五口，影之道保持关闭）；全图传送员/老兵/沙巴克传送员/行会战使者新增极限之地免费传送；道士高阶技能【召唤月灵】实装并加入Boss掉落！",
   "packs": [
     {
-      "file": "patch_2.1.65.pck",
+      "file": "patch_2.1.66.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.65",
+      "id": "patch_2.1.66",
       "platform": "all",
       "required": true,
-      "sha256": "7c37b273968073e5e7809dbec423d20fb2a22455e0ae173e952f32d9db4da630",
-      "size": 1907172.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@0f5336a/v2.1.65/patch_2.1.65.pck"
+      "sha256": "bc5ba02e228849015b4e8e6164aaaea474083a8b08e167a55951367051bd8bba",
+      "size": 1909508.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@96e9aee/v2.1.66/patch_2.1.66.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "XicBIF3cV+C5AloUjfxP4rm97ao+AMxqv+CGRjdvhnlYiJDxGqTnDBdSNPMsZrnBgGZ3Bb/W+L9+cWnoUmYriNLghoeUgXbdFm7H6uFur+alaTehR+0w8ury1L0UNFnQxcH5n4hWH154hDreZvKcanv6exoink34Ve3beshYZbS/HwMpn0KIMfn/tuZnQcL9WBiH8eh8H66xYDx9vPIAtWrXUXlwiuKT40pj1zlKhQCjO5w3n+FrphZg8Q1o640q85UaQE/xHhYOaNOVjEByII0btqhwnyEeunNDoOKSGEgdc22Q7pGNv1PM4+qkQ9BhLfJmHfLyTW1gQtX4liwFkg==",
-  "version": "2.1.65"
+  "signature": "jSrF4Plx0Jqcihv9vs5CqgIBb2LnhEL9XdqMGbBLLDt0zxjVFVMAETX2cuMOot3Nn1Cva6KhTMtz69zAQnD02cxYsH5kkCCXKL3+B+De9c3wAI26Iw33oec3w64rPnbP9bgCmYMKVoy2LaG/0KtYWsCICZcmLRB87VRe3McAYPLkhaSh3ujO/WOYGXMSXNiPobtlzjEZvNzpEc+GbG/jQBKaIthWTYckX2W6lxm+Wut8AZlwU9qhcBBxqnqfYJpIVPjmMXAmD3Pn5eBulueQRORcpq1LLtFGRpoIIyi6/x0MUxs4cJd7IfkEEYQcoZSViesD38NG29QYPJOnQcOuHA==",
+  "version": "2.1.66"
 }
