@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800675289.0,
+  "expires_at": 1800675531.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798083289.0,
+  "generated_at": 1798083531.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.67 热更：同盟行会玩家名字强制显示为亮蓝色（#1E90FF），与本行会一致，避免联盟战误认队友；服务端同步修复同盟旧仇误伤、对齐沙巴克正大门守军与斥候坐标！",
+  "notes": "v2.1.68 热更：修复【极限之地(D701)】传送落点 (102,99) 孤岛卡死问题！新落点 (92,100) 经 BFS 实测 7x7 全开阔，直通垃圾口/武器店/衣服店/监狱全部四口（连通域 4,925 格）！",
   "packs": [
     {
-      "file": "patch_2.1.67.pck",
+      "file": "patch_2.1.68.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.67",
+      "id": "patch_2.1.68",
       "platform": "all",
       "required": true,
-      "sha256": "24ecd89fabbcb9b90cec930aef83bd56d5c2e6bd8d6ad36203957526e99fba46",
+      "sha256": "52d93df495bf438165821c34d3b9e9ed57ff6dabf5b730e3c096bb13cef9551a",
       "size": 1910276.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@816ab3d/v2.1.67/patch_2.1.67.pck"
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@55c380c/v2.1.68/patch_2.1.68.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "k9DpAcvOY4Rv9N7ZpNCTYW+D+JKtYzQpAfH+lpbFsuAGOYrmG14A3qZWGOUs3uueClxyivHo0awd+TekdFnFJae7oGxmzvxaTX6wuUIuqdWXFQhnHn73GvNZs0EfiAorX2lx7Hdl1E7PRw6BEcaaRr70GOQY8WsSW6wBfiJHwus+B1cpDZFbucQxgteMeFJDUltDrweldeSAgZmNn1752trT1bdoMoWloKbgiC0BJNEW+pJMIP5AXzopA72ilH40oxiLgPXUrLAigW+3atxAb7tQrkf4bkLGAP4RGIy7lozSRydknN8NgmfIM5cTUKzAUuldpMegRC2BP2mME5kP7w==",
-  "version": "2.1.67"
+  "signature": "f2Yho+pcB5g1XZTpe7sLCWwobXMgMsutDKIKWRt6s2d4747ZMhr1/aulzlQ9fOc38F1XMrdEVr08SBaEW4VM8QJU1M1sMKj127bVfdduaU05Pkd8XPhuhvndlbTIv3HJ1bk/S+NmyLGt4TLMdQZDt3M7Y2Ogj5sGPrn3hFXa8Lfjylza5T38l6fCbHeY0ZmjFrIN/ZD6zd3KxK+zd7JLs7yGeDsHyyvlCTcbbWrUk9vbRtVznpuAFZbl6jgY3XIIyjRUFON+RBHZHEzkZJ8k3t7Jfx4F4jWt82J277j46N3HrBoUjlctNh/pdcIYqAUgrXU+nGvVGPQqXcyZOwuRQw==",
+  "version": "2.1.68"
 }
