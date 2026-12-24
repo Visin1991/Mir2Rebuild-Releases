@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "expires_at": 1800674273.0,
+  "expires_at": 1800675289.0,
   "external_files": [],
   "force_update": false,
-  "generated_at": 1798082273.0,
+  "generated_at": 1798083289.0,
   "key_id": "prod-2026",
   "min_engine": "4.8",
-  "notes": "v2.1.66 热更：新增沙巴克地下通道【极限之地(D701)】双向三口（武器店/衣服店/监狱，加上原垃圾口与正大门共五口，影之道保持关闭）；全图传送员/老兵/沙巴克传送员/行会战使者新增极限之地免费传送；道士高阶技能【召唤月灵】实装并加入Boss掉落！",
+  "notes": "v2.1.67 热更：同盟行会玩家名字强制显示为亮蓝色（#1E90FF），与本行会一致，避免联盟战误认队友；服务端同步修复同盟旧仇误伤、对齐沙巴克正大门守军与斥候坐标！",
   "packs": [
     {
-      "file": "patch_2.1.66.pck",
+      "file": "patch_2.1.67.pck",
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -47,17 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "id": "patch_2.1.66",
+      "id": "patch_2.1.67",
       "platform": "all",
       "required": true,
-      "sha256": "bc5ba02e228849015b4e8e6164aaaea474083a8b08e167a55951367051bd8bba",
-      "size": 1909508.0,
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@96e9aee/v2.1.66/patch_2.1.66.pck"
+      "sha256": "24ecd89fabbcb9b90cec930aef83bd56d5c2e6bd8d6ad36203957526e99fba46",
+      "size": 1910276.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@816ab3d/v2.1.67/patch_2.1.67.pck"
     }
   ],
   "platform": "all",
   "schema": 2.0,
   "sig_alg": "RSA-SHA256",
-  "signature": "jSrF4Plx0Jqcihv9vs5CqgIBb2LnhEL9XdqMGbBLLDt0zxjVFVMAETX2cuMOot3Nn1Cva6KhTMtz69zAQnD02cxYsH5kkCCXKL3+B+De9c3wAI26Iw33oec3w64rPnbP9bgCmYMKVoy2LaG/0KtYWsCICZcmLRB87VRe3McAYPLkhaSh3ujO/WOYGXMSXNiPobtlzjEZvNzpEc+GbG/jQBKaIthWTYckX2W6lxm+Wut8AZlwU9qhcBBxqnqfYJpIVPjmMXAmD3Pn5eBulueQRORcpq1LLtFGRpoIIyi6/x0MUxs4cJd7IfkEEYQcoZSViesD38NG29QYPJOnQcOuHA==",
-  "version": "2.1.66"
+  "signature": "k9DpAcvOY4Rv9N7ZpNCTYW+D+JKtYzQpAfH+lpbFsuAGOYrmG14A3qZWGOUs3uueClxyivHo0awd+TekdFnFJae7oGxmzvxaTX6wuUIuqdWXFQhnHn73GvNZs0EfiAorX2lx7Hdl1E7PRw6BEcaaRr70GOQY8WsSW6wBfiJHwus+B1cpDZFbucQxgteMeFJDUltDrweldeSAgZmNn1752trT1bdoMoWloKbgiC0BJNEW+pJMIP5AXzopA72ilH40oxiLgPXUrLAigW+3atxAb7tQrkf4bkLGAP4RGIy7lozSRydknN8NgmfIM5cTUKzAUuldpMegRC2BP2mME5kP7w==",
+  "version": "2.1.67"
 }

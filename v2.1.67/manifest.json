@@ -1,21 +1,15 @@
 {
-  "schema": 2,
-  "version": "2.1.67",
-  "min_engine": "4.8",
   "channel": "stable",
+  "expires_at": 1800675289.0,
+  "external_files": [],
   "force_update": false,
+  "generated_at": 1798083289.0,
+  "key_id": "prod-2026",
+  "min_engine": "4.8",
   "notes": "v2.1.67 热更：同盟行会玩家名字强制显示为亮蓝色（#1E90FF），与本行会一致，避免联盟战误认队友；服务端同步修复同盟旧仇误伤、对齐沙巴克正大门守军与斥候坐标！",
-  "generated_at": 1798083289,
-  "expires_at": 1800675289,
-  "platform": "all",
   "packs": [
     {
-      "id": "patch_2.1.67",
       "file": "patch_2.1.67.pck",
-      "platform": "all",
-      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases/v2.1.67/patch_2.1.67.pck",
-      "sha256": "24ecd89fabbcb9b90cec930aef83bd56d5c2e6bd8d6ad36203957526e99fba46",
-      "size": 1910276,
       "files": [
         "project.godot",
         "scenes/TitleScreen.tscn",
@@ -53,11 +47,17 @@
         "scripts/world/SpellEffect.gd",
         "scripts/world/WorldManager.gd"
       ],
-      "required": true
+      "id": "patch_2.1.67",
+      "platform": "all",
+      "required": true,
+      "sha256": "24ecd89fabbcb9b90cec930aef83bd56d5c2e6bd8d6ad36203957526e99fba46",
+      "size": 1910276.0,
+      "url": "https://cdn.jsdelivr.net/gh/Visin1991/Mir2Rebuild-Releases@816ab3d/v2.1.67/patch_2.1.67.pck"
     }
   ],
-  "external_files": [],
-  "sig_alg": "unsigned",
-  "key_id": "",
-  "signature": ""
+  "platform": "all",
+  "schema": 2.0,
+  "sig_alg": "RSA-SHA256",
+  "signature": "k9DpAcvOY4Rv9N7ZpNCTYW+D+JKtYzQpAfH+lpbFsuAGOYrmG14A3qZWGOUs3uueClxyivHo0awd+TekdFnFJae7oGxmzvxaTX6wuUIuqdWXFQhnHn73GvNZs0EfiAorX2lx7Hdl1E7PRw6BEcaaRr70GOQY8WsSW6wBfiJHwus+B1cpDZFbucQxgteMeFJDUltDrweldeSAgZmNn1752trT1bdoMoWloKbgiC0BJNEW+pJMIP5AXzopA72ilH40oxiLgPXUrLAigW+3atxAb7tQrkf4bkLGAP4RGIy7lozSRydknN8NgmfIM5cTUKzAUuldpMegRC2BP2mME5kP7w==",
+  "version": "2.1.67"
 }
